@@ -1,0 +1,1603 @@
+{
+ "source": "seed",
+ "generatedAt": "2026-12-15T17:56:25.486Z",
+ "products": [
+  {
+   "id": 4075,
+   "slug": "mens-easy-blend-polo-t-shirt",
+   "name": "Men's Easy Blend Polo T-shirt",
+   "sku": "M265",
+   "price": 28,
+   "type": "variable",
+   "categoryIds": [
+    550
+   ],
+   "images": [
+    "https://kornfieldonline.com/wp-content/uploads/2026/06/new-added-men-polo-_page-0001-scaled.jpg"
+   ],
+   "shortDescription": "",
+   "attributes": []
+  },
+  {
+   "id": 4049,
+   "slug": "platinum-federal-credit-union-can-cooler",
+   "name": "Platinum Federal Credit Union Can Cooler",
+   "sku": "LBH22",
+   "price": 20,
+   "type": "simple",
+   "categoryIds": [
+    550
+   ],
+   "images": [
+    "https://kornfieldonline.com/wp-content/uploads/2026/05/Platinum-Federal-Credit-Union-Can-Cooler.png"
+   ],
+   "shortDescription": "",
+   "attributes": []
+  },
+  {
+   "id": 4048,
+   "slug": "platinum-federal-credit-union-vacuum-insulated-water-bottle-black",
+   "name": "Platinum Federal Credit Union Vacuum Insulated Water Bottle Black",
+   "sku": "LWB202",
+   "price": 30,
+   "type": "simple",
+   "categoryIds": [
+    550
+   ],
+   "images": [
+    "https://kornfieldonline.com/wp-content/uploads/2026/05/Platinum-Federal-Credit-Union-Vacuum-Insulated-Water-Bottle-Black.png"
+   ],
+   "shortDescription": "",
+   "attributes": []
+  },
+  {
+   "id": 4047,
+   "slug": "platinum-federal-credit-union-womens-polo-shirt",
+   "name": "Platinum Federal Credit Union Women's Polo Shirt",
+   "sku": "M265W",
+   "price": 28,
+   "type": "variable",
+   "categoryIds": [
+    550
+   ],
+   "images": [
+    "https://kornfieldonline.com/wp-content/uploads/2026/05/Platinum-Federal-Credit-Union-Womens-Polo-Shirt.png"
+   ],
+   "shortDescription": "",
+   "attributes": []
+  },
+  {
+   "id": 4044,
+   "slug": "platinum-federal-credit-union-travel-mug-blue",
+   "name": "Platinum Federal Credit Union Travel Mug Blue",
+   "sku": "LCM111",
+   "price": 20,
+   "type": "simple",
+   "categoryIds": [
+    550
+   ],
+   "images": [
+    "https://kornfieldonline.com/wp-content/uploads/2026/05/Platinum-Federal-Credit-Union-Travel-Mug-Blue.png"
+   ],
+   "shortDescription": "",
+   "attributes": []
+  },
+  {
+   "id": 4042,
+   "slug": "platinum-federal-credit-union-tumbler-with-handle",
+   "name": "Platinum Federal Credit Union Tumbler with Handle",
+   "sku": "LTM7432",
+   "price": 30,
+   "type": "simple",
+   "categoryIds": [
+    550
+   ],
+   "images": [
+    "https://kornfieldonline.com/wp-content/uploads/2026/05/Platinum-Federal-Credit-Union-Tumbler-with-Handle.png"
+   ],
+   "shortDescription": "",
+   "attributes": []
+  },
+  {
+   "id": 4040,
+   "slug": "platinum-federal-credit-union-journal",
+   "name": "Platinum Federal Credit Union Journal",
+   "sku": "GFT654",
+   "price": 20,
+   "type": "simple",
+   "categoryIds": [
+    550
+   ],
+   "images": [
+    "https://kornfieldonline.com/wp-content/uploads/2026/05/Platinum-Federal-Credit-Union-Journal.png"
+   ],
+   "shortDescription": "",
+   "attributes": []
+  },
+  {
+   "id": 4034,
+   "slug": "platinum-fcu-mug",
+   "name": "Platinum FCU Mug",
+   "sku": "LMG63",
+   "price": 14,
+   "type": "simple",
+   "categoryIds": [
+    550
+   ],
+   "images": [
+    "https://kornfieldonline.com/wp-content/uploads/2026/05/Platinum-FCU-Mug.png"
+   ],
+   "shortDescription": "",
+   "attributes": []
+  },
+  {
+   "id": 3911,
+   "slug": "pennywise-dtf-transfer",
+   "name": "Pennywise DTF Transfer",
+   "sku": null,
+   "price": 4,
+   "type": "simple",
+   "categoryIds": [
+    552
+   ],
+   "images": [
+    "https://kornfieldonline.com/wp-content/uploads/2025/12/Screenshot_2025-10-09_080646.webp"
+   ],
+   "shortDescription": "",
+   "attributes": []
+  },
+  {
+   "id": 3909,
+   "slug": "boots-on-the-ground-pink",
+   "name": "Boots On The Ground (Pink)",
+   "sku": null,
+   "price": 4,
+   "type": "simple",
+   "categoryIds": [
+    552
+   ],
+   "images": [
+    "https://kornfieldonline.com/wp-content/uploads/2025/12/boots.webp"
+   ],
+   "shortDescription": "",
+   "attributes": []
+  },
+  {
+   "id": 3907,
+   "slug": "juneteenth-black-history-dtf-transfer",
+   "name": "Juneteenth Black History DTF Transfer",
+   "sku": null,
+   "price": 4,
+   "type": "simple",
+   "categoryIds": [
+    552
+   ],
+   "images": [
+    "https://kornfieldonline.com/wp-content/uploads/2025/12/44921411-72bd-4451-97cd-be86d85eadee_5f97f7ea-c475-444f-9827-34eb369855ab.webp"
+   ],
+   "shortDescription": "",
+   "attributes": []
+  },
+  {
+   "id": 3905,
+   "slug": "teach-love-inspire-dtf-transfers",
+   "name": "Teach Love Inspire DTF Transfers",
+   "sku": null,
+   "price": 1,
+   "type": "simple",
+   "categoryIds": [
+    552
+   ],
+   "images": [
+    "https://kornfieldonline.com/wp-content/uploads/2025/12/loveteach.webp"
+   ],
+   "shortDescription": "",
+   "attributes": []
+  },
+  {
+   "id": 3903,
+   "slug": "autism-flower-dtf-transfers",
+   "name": "Autism Flower DTF Transfers",
+   "sku": null,
+   "price": 4,
+   "type": "simple",
+   "categoryIds": [
+    552
+   ],
+   "images": [
+    "https://kornfieldonline.com/wp-content/uploads/2025/12/a0eddf6b-7e2c-4f7c-aac0-b686391bb86b_dfeda2c6-4005-402e-98e3-dcefe20e1583.webp"
+   ],
+   "shortDescription": "",
+   "attributes": []
+  },
+  {
+   "id": 3901,
+   "slug": "all-american-dude",
+   "name": "All American Dude",
+   "sku": null,
+   "price": 4,
+   "type": "simple",
+   "categoryIds": [
+    552
+   ],
+   "images": [
+    "https://kornfieldonline.com/wp-content/uploads/2025/12/AllAmericanDude.webp"
+   ],
+   "shortDescription": "",
+   "attributes": []
+  },
+  {
+   "id": 3891,
+   "slug": "upload-print-ready-gang-sheet",
+   "name": "Upload Print Ready Gang Sheet",
+   "sku": null,
+   "price": 13,
+   "type": "variable",
+   "categoryIds": [],
+   "images": [
+    "https://kornfieldonline.com/wp-content/uploads/2025/12/Screenshot2023-12-15110548.webp"
+   ],
+   "shortDescription": "",
+   "attributes": []
+  },
+  {
+   "id": 3882,
+   "slug": "your-custom-dtf-gang-sheet",
+   "name": "Your Custom DTF Gang Sheet",
+   "sku": null,
+   "price": 13,
+   "type": "variable",
+   "categoryIds": [],
+   "images": [
+    "https://kornfieldonline.com/wp-content/uploads/2025/12/gangsheet_2_8ea5d234-2a1e-4243-92ad-fdf154caa6ba.webp"
+   ],
+   "shortDescription": "",
+   "attributes": []
+  },
+  {
+   "id": 3873,
+   "slug": "upload-single-dtf-image-by-size",
+   "name": "Upload Single DTF Image by Size",
+   "sku": null,
+   "price": 3,
+   "type": "variable",
+   "categoryIds": [],
+   "images": [
+    "https://kornfieldonline.com/wp-content/uploads/2025/12/CustomDTFTransfer.webp"
+   ],
+   "shortDescription": "",
+   "attributes": []
+  },
+  {
+   "id": 3369,
+   "slug": "perforated-vehicle-decals",
+   "name": "Perforated Vehicle Decals",
+   "sku": null,
+   "price": null,
+   "type": "simple",
+   "categoryIds": [
+    548,
+    514
+   ],
+   "images": [
+    "https://kornfieldonline.com/wp-content/uploads/2024/05/Perforated-Vehicle-Decal-SQS-3-10710-1.jpg"
+   ],
+   "shortDescription": "",
+   "attributes": []
+  },
+  {
+   "id": 3350,
+   "slug": "yard-signs",
+   "name": "Yard Signs",
+   "sku": null,
+   "price": null,
+   "type": "simple",
+   "categoryIds": [
+    514,
+    547
+   ],
+   "images": [
+    "https://kornfieldonline.com/wp-content/uploads/2024/05/Yard-signs-real-estate-sqs-11010-1.jpg"
+   ],
+   "shortDescription": "",
+   "attributes": []
+  },
+  {
+   "id": 3306,
+   "slug": "table-covers",
+   "name": "Table Covers",
+   "sku": null,
+   "price": null,
+   "type": "simple",
+   "categoryIds": [
+    514,
+    544
+   ],
+   "images": [
+    "https://kornfieldonline.com/wp-content/uploads/2024/05/Table-Covers-Street-Market-10932-2.jpg"
+   ],
+   "shortDescription": "",
+   "attributes": []
+  },
+  {
+   "id": 3290,
+   "slug": "step-and-repeat-banners",
+   "name": "Step and Repeat Banners",
+   "sku": null,
+   "price": null,
+   "type": "simple",
+   "categoryIds": [
+    514,
+    543
+   ],
+   "images": [
+    "https://kornfieldonline.com/wp-content/uploads/2024/05/Step-and-Repeat-Banner-Case-SQS-10537-1.jpg"
+   ],
+   "shortDescription": "",
+   "attributes": []
+  },
+  {
+   "id": 3282,
+   "slug": "retractable-banner-standard",
+   "name": "Retractable Banner (Standard)",
+   "sku": null,
+   "price": null,
+   "type": "simple",
+   "categoryIds": [
+    542,
+    514
+   ],
+   "images": [
+    "https://kornfieldonline.com/wp-content/uploads/2024/05/Retractable-Banner-Standard-Sizing-Chart-15900-2-1.jpg"
+   ],
+   "shortDescription": "",
+   "attributes": []
+  },
+  {
+   "id": 3252,
+   "slug": "rack-cards",
+   "name": "Rack Cards",
+   "sku": null,
+   "price": null,
+   "type": "simple",
+   "categoryIds": [
+    539,
+    514
+   ],
+   "images": [
+    "https://kornfieldonline.com/wp-content/uploads/2024/05/Rack-card-close-up-glossy-SQS-10386-1.jpg"
+   ],
+   "shortDescription": "",
+   "attributes": []
+  },
+  {
+   "id": 3240,
+   "slug": "promotional-magnets",
+   "name": "Promotional Magnets",
+   "sku": null,
+   "price": null,
+   "type": "simple",
+   "categoryIds": [
+    537,
+    514
+   ],
+   "images": [
+    "https://kornfieldonline.com/wp-content/uploads/2024/05/Promotional-Magnets-0013-calender-year-info-on-fridge-10913-1.jpg"
+   ],
+   "shortDescription": "",
+   "attributes": []
+  },
+  {
+   "id": 3214,
+   "slug": "pop-up-displays",
+   "name": "Pop Up Displays",
+   "sku": null,
+   "price": null,
+   "type": "simple",
+   "categoryIds": [
+    536,
+    514
+   ],
+   "images": [
+    "https://kornfieldonline.com/wp-content/uploads/2024/05/Pop-up-display-3-SQS-10350-1.jpg"
+   ],
+   "shortDescription": "",
+   "attributes": []
+  },
+  {
+   "id": 3185,
+   "slug": "opaque-window-clings",
+   "name": "Opaque Window Clings",
+   "sku": null,
+   "price": null,
+   "type": "simple",
+   "categoryIds": [
+    534,
+    514
+   ],
+   "images": [
+    "https://kornfieldonline.com/wp-content/uploads/2024/05/Opaque-Window-Cling-Inside-Glass-10883-2.jpg"
+   ],
+   "shortDescription": "",
+   "attributes": []
+  },
+  {
+   "id": 3127,
+   "slug": "mesh-banners",
+   "name": "Mesh Banners",
+   "sku": null,
+   "price": null,
+   "type": "simple",
+   "categoryIds": [
+    532,
+    514
+   ],
+   "images": [
+    "https://kornfieldonline.com/wp-content/uploads/2024/05/Mesh-Banner-Perforation-775x475-16427.jpg"
+   ],
+   "shortDescription": "",
+   "attributes": []
+  },
+  {
+   "id": 3118,
+   "slug": "car-truck-magnets",
+   "name": "Car & Truck Magnets",
+   "sku": null,
+   "price": null,
+   "type": "simple",
+   "categoryIds": [
+    531,
+    514
+   ],
+   "images": [
+    "https://kornfieldonline.com/wp-content/uploads/2024/05/Magnet-Product-Features-1-15884.jpg"
+   ],
+   "shortDescription": "",
+   "attributes": []
+  },
+  {
+   "id": 3106,
+   "slug": "floor-decals",
+   "name": "Floor Decals",
+   "sku": null,
+   "price": null,
+   "type": "simple",
+   "categoryIds": [
+    530,
+    514
+   ],
+   "images": [
+    "https://kornfieldonline.com/wp-content/uploads/2024/05/Floor-Decal-SQS-10071201.jpg"
+   ],
+   "shortDescription": "",
+   "attributes": []
+  },
+  {
+   "id": 3096,
+   "slug": "giant-check",
+   "name": "Giant Check",
+   "sku": null,
+   "price": null,
+   "type": "simple",
+   "categoryIds": [
+    529,
+    514
+   ],
+   "images": [
+    "https://kornfieldonline.com/wp-content/uploads/2024/05/Easy-to-Clean-Giant-Check-16389.jpg"
+   ],
+   "shortDescription": "",
+   "attributes": []
+  },
+  {
+   "id": 3085,
+   "slug": "gatorboard-signs",
+   "name": "Gatorboard Signs",
+   "sku": null,
+   "price": null,
+   "type": "simple",
+   "categoryIds": [
+    528,
+    514
+   ],
+   "images": [
+    "https://kornfieldonline.com/wp-content/uploads/2024/05/Gatorboard-7-SQS-9940.jpg"
+   ],
+   "shortDescription": "",
+   "attributes": []
+  },
+  {
+   "id": 3075,
+   "slug": "foam-board-signs",
+   "name": "Foam Board Signs",
+   "sku": null,
+   "price": null,
+   "type": "simple",
+   "categoryIds": [
+    527,
+    514
+   ],
+   "images": [
+    "https://kornfieldonline.com/wp-content/uploads/2024/05/Foamboard-Material-775x475-15013.jpg"
+   ],
+   "shortDescription": "",
+   "attributes": []
+  },
+  {
+   "id": 3065,
+   "slug": "custom-flags",
+   "name": "Custom Flags",
+   "sku": null,
+   "price": null,
+   "type": "simple",
+   "categoryIds": [
+    526,
+    514
+   ],
+   "images": [
+    "https://kornfieldonline.com/wp-content/uploads/2024/05/Custom-Flag-Garage-13700.jpg"
+   ],
+   "shortDescription": "",
+   "attributes": []
+  },
+  {
+   "id": 3054,
+   "slug": "feather-flag-banners",
+   "name": "Feather Flag Banners",
+   "sku": null,
+   "price": null,
+   "type": "simple",
+   "categoryIds": [
+    525,
+    514
+   ],
+   "images": [
+    "https://kornfieldonline.com/wp-content/uploads/2024/05/Feather-flags-SQS-10024.jpg"
+   ],
+   "shortDescription": "",
+   "attributes": []
+  },
+  {
+   "id": 3047,
+   "slug": "fabric-banners",
+   "name": "Fabric Banners",
+   "sku": null,
+   "price": null,
+   "type": "simple",
+   "categoryIds": [
+    523,
+    514
+   ],
+   "images": [
+    "https://kornfieldonline.com/wp-content/uploads/2024/05/Fabric-banner-sqs-10733.jpg"
+   ],
+   "shortDescription": "",
+   "attributes": []
+  },
+  {
+   "id": 3038,
+   "slug": "clear-window-decals",
+   "name": "Clear Window Decals",
+   "sku": null,
+   "price": null,
+   "type": "simple",
+   "categoryIds": [
+    522,
+    514
+   ],
+   "images": [
+    "https://kornfieldonline.com/wp-content/uploads/2024/05/Clear-Window-Decal-Hero-775x475-16449201.jpg"
+   ],
+   "shortDescription": "",
+   "attributes": []
+  },
+  {
+   "id": 3033,
+   "slug": "clear-window-clings",
+   "name": "Clear Window Clings",
+   "sku": null,
+   "price": null,
+   "type": "simple",
+   "categoryIds": [
+    521,
+    514
+   ],
+   "images": [
+    "https://kornfieldonline.com/wp-content/uploads/2024/05/Clear-Window-Cling-Install2-10850.jpeg"
+   ],
+   "shortDescription": "",
+   "attributes": []
+  },
+  {
+   "id": 3009,
+   "slug": "backdrops",
+   "name": "Backdrops",
+   "sku": null,
+   "price": null,
+   "type": "simple",
+   "categoryIds": [
+    519,
+    514
+   ],
+   "images": [
+    "https://kornfieldonline.com/wp-content/uploads/2024/05/Signs_Backdrop_Product_Image_PDP_C_424-x-259.jpg"
+   ],
+   "shortDescription": "",
+   "attributes": []
+  },
+  {
+   "id": 2998,
+   "slug": "aluminum-signs",
+   "name": "Aluminum Signs",
+   "sku": null,
+   "price": null,
+   "type": "simple",
+   "categoryIds": [
+    518,
+    514
+   ],
+   "images": [
+    "https://kornfieldonline.com/wp-content/uploads/2024/05/Aluminum-Hero-775x475-15033.jpg"
+   ],
+   "shortDescription": "",
+   "attributes": []
+  },
+  {
+   "id": 2991,
+   "slug": "a-frame-signs",
+   "name": "A-Frame Signs",
+   "sku": null,
+   "price": null,
+   "type": "simple",
+   "categoryIds": [
+    517,
+    514
+   ],
+   "images": [
+    "https://kornfieldonline.com/wp-content/uploads/2024/05/Premium-A-Frame-Beach-Rentals-775x475-14585.jpg"
+   ],
+   "shortDescription": "",
+   "attributes": []
+  },
+  {
+   "id": 2984,
+   "slug": "acrylic-signs",
+   "name": "Acrylic Signs",
+   "sku": null,
+   "price": null,
+   "type": "simple",
+   "categoryIds": [
+    516,
+    514
+   ],
+   "images": [
+    "https://kornfieldonline.com/wp-content/uploads/2024/05/Acrylic-Lobby-16069.jpg"
+   ],
+   "shortDescription": "",
+   "attributes": []
+  },
+  {
+   "id": 2977,
+   "slug": "vinyl-banners",
+   "name": "Vinyl Banners",
+   "sku": null,
+   "price": null,
+   "type": "simple",
+   "categoryIds": [
+    514,
+    515
+   ],
+   "images": [
+    "https://kornfieldonline.com/wp-content/uploads/2024/05/Vinyl_Banner.jpg"
+   ],
+   "shortDescription": "",
+   "attributes": []
+  },
+  {
+   "id": 2312,
+   "slug": "leatherette-plaques-llp6912",
+   "name": "Leatherette Plaques – LLP6912",
+   "sku": "LLP6912",
+   "price": 30,
+   "type": "simple",
+   "categoryIds": [
+    493,
+    490
+   ],
+   "images": [
+    "https://kornfieldonline.com/wp-content/uploads/2024/04/LLP6912-e7785aa6.jpg"
+   ],
+   "shortDescription": "",
+   "attributes": []
+  },
+  {
+   "id": 2310,
+   "slug": "leatherette-plaques-llp6810",
+   "name": "Leatherette Plaques – LLP6810",
+   "sku": "LLP6810",
+   "price": 26,
+   "type": "simple",
+   "categoryIds": [
+    493,
+    490
+   ],
+   "images": [
+    "https://kornfieldonline.com/wp-content/uploads/2024/04/LLP6810-d16a418d.jpg"
+   ],
+   "shortDescription": "",
+   "attributes": []
+  },
+  {
+   "id": 2308,
+   "slug": "leatherette-plaques-llp679",
+   "name": "Leatherette Plaques – LLP679",
+   "sku": "LLP679",
+   "price": 23,
+   "type": "simple",
+   "categoryIds": [
+    493,
+    490
+   ],
+   "images": [
+    "https://kornfieldonline.com/wp-content/uploads/2024/04/LLP679-9f4113cf.jpg"
+   ],
+   "shortDescription": "",
+   "attributes": []
+  },
+  {
+   "id": 2264,
+   "slug": "perpetual-plaques-wpp84",
+   "name": "Perpetual Plaques – WPP84",
+   "sku": "WPP84",
+   "price": 792,
+   "type": "simple",
+   "categoryIds": [
+    492,
+    490
+   ],
+   "images": [
+    "https://kornfieldonline.com/wp-content/uploads/2024/04/WPP84-9cd0c822.jpg"
+   ],
+   "shortDescription": "",
+   "attributes": []
+  },
+  {
+   "id": 2254,
+   "slug": "perpetual-plaques-wpp24",
+   "name": "Perpetual Plaques – WPP24",
+   "sku": "WPP24",
+   "price": 288,
+   "type": "simple",
+   "categoryIds": [
+    492,
+    490
+   ],
+   "images": [
+    "https://kornfieldonline.com/wp-content/uploads/2024/04/WPP24-6c7f534b.jpg"
+   ],
+   "shortDescription": "",
+   "attributes": []
+  },
+  {
+   "id": 2250,
+   "slug": "perpetual-plaques-wpp12",
+   "name": "Perpetual Plaques – WPP12",
+   "sku": "WPP12",
+   "price": 196,
+   "type": "simple",
+   "categoryIds": [
+    492,
+    490
+   ],
+   "images": [
+    "https://kornfieldonline.com/wp-content/uploads/2024/04/WPP12-16294b13.jpg"
+   ],
+   "shortDescription": "",
+   "attributes": []
+  },
+  {
+   "id": 2218,
+   "slug": "wood-plaques-8c604c",
+   "name": "Wood Plaques – 8C604C",
+   "sku": "8C604C",
+   "price": 112.95,
+   "type": "simple",
+   "categoryIds": [
+    490,
+    491
+   ],
+   "images": [
+    "https://kornfieldonline.com/wp-content/uploads/2024/04/8C604C-d6761925.png"
+   ],
+   "shortDescription": "",
+   "attributes": []
+  },
+  {
+   "id": 2212,
+   "slug": "wood-plaques-8c602c",
+   "name": "Wood Plaques – 8C602C",
+   "sku": "8C602C",
+   "price": 149,
+   "type": "simple",
+   "categoryIds": [
+    490,
+    491
+   ],
+   "images": [
+    "https://kornfieldonline.com/wp-content/uploads/2024/04/8C602C-0f927a05.png"
+   ],
+   "shortDescription": "",
+   "attributes": []
+  },
+  {
+   "id": 2140,
+   "slug": "wood-plaques-wlp09",
+   "name": "Wood Plaques – WLP09",
+   "sku": "WLP09",
+   "price": 45,
+   "type": "simple",
+   "categoryIds": [
+    490,
+    491
+   ],
+   "images": [
+    "https://kornfieldonline.com/wp-content/uploads/2024/04/WLP09-f03b98f0.jpg"
+   ],
+   "shortDescription": "",
+   "attributes": []
+  },
+  {
+   "id": 2118,
+   "slug": "wood-plaques-gwst912",
+   "name": "Wood Plaques – GWST912",
+   "sku": "GWST912",
+   "price": 53,
+   "type": "simple",
+   "categoryIds": [
+    490,
+    491
+   ],
+   "images": [
+    "https://kornfieldonline.com/wp-content/uploads/2024/04/GWST912-61006cd4.jpg"
+   ],
+   "shortDescription": "",
+   "attributes": []
+  },
+  {
+   "id": 2098,
+   "slug": "wood-plaques-gra912",
+   "name": "Wood Plaques – GRA912",
+   "sku": "GRA912",
+   "price": 39.5,
+   "type": "simple",
+   "categoryIds": [
+    490,
+    491
+   ],
+   "images": [
+    "https://kornfieldonline.com/wp-content/uploads/2024/04/GRA912-ccee83c6.jpg"
+   ],
+   "shortDescription": "",
+   "attributes": []
+  },
+  {
+   "id": 2056,
+   "slug": "wood-plaques-csp912",
+   "name": "Wood Plaques – CSP912",
+   "sku": "CSP912",
+   "price": 230,
+   "type": "simple",
+   "categoryIds": [
+    490,
+    491
+   ],
+   "images": [
+    "https://kornfieldonline.com/wp-content/uploads/2024/04/CSP912-36f93a8b.jpg"
+   ],
+   "shortDescription": "",
+   "attributes": []
+  },
+  {
+   "id": 1994,
+   "slug": "cup-awards-awards-cry051s",
+   "name": "Cup Award – CRY051S",
+   "sku": "CRY051S",
+   "price": 218,
+   "type": "simple",
+   "categoryIds": [
+    356,
+    480
+   ],
+   "images": [
+    "https://kornfieldonline.com/wp-content/uploads/2024/04/CRY051S-da0cac49.png"
+   ],
+   "shortDescription": "",
+   "attributes": []
+  },
+  {
+   "id": 1990,
+   "slug": "cup-awards-awards-cry051l",
+   "name": "Cup Award – CRY051L",
+   "sku": "CRY051L",
+   "price": 305,
+   "type": "simple",
+   "categoryIds": [
+    356,
+    480
+   ],
+   "images": [
+    "https://kornfieldonline.com/wp-content/uploads/2024/04/CRY051L-9c02512f.png"
+   ],
+   "shortDescription": "",
+   "attributes": []
+  },
+  {
+   "id": 1984,
+   "slug": "cup-awards-awards-cry039l",
+   "name": "Cup Award – CRY039L",
+   "sku": "CRY039L",
+   "price": 160,
+   "type": "simple",
+   "categoryIds": [
+    356,
+    480
+   ],
+   "images": [
+    "https://kornfieldonline.com/wp-content/uploads/2024/04/CRY039L-50044b46.png"
+   ],
+   "shortDescription": "",
+   "attributes": []
+  },
+  {
+   "id": 1982,
+   "slug": "art-glass-sculptures-awards-ags64",
+   "name": "Art Glass Sculpture – AGS64",
+   "sku": "AGS64",
+   "price": 94,
+   "type": "simple",
+   "categoryIds": [
+    479,
+    356
+   ],
+   "images": [
+    "https://kornfieldonline.com/wp-content/uploads/2024/04/AGS64-2afb7a97.png"
+   ],
+   "shortDescription": "",
+   "attributes": []
+  },
+  {
+   "id": 1972,
+   "slug": "art-glass-sculptures-awards-ags48",
+   "name": "Art Glass Sculpture – AGS48",
+   "sku": "AGS48",
+   "price": 175,
+   "type": "simple",
+   "categoryIds": [
+    479,
+    356
+   ],
+   "images": [
+    "https://kornfieldonline.com/wp-content/uploads/2024/04/AGS48-6c9b05a5.png"
+   ],
+   "shortDescription": "",
+   "attributes": []
+  },
+  {
+   "id": 1936,
+   "slug": "art-glass-sculptures-awards-ags04",
+   "name": "Art Glass Sculpture – AGS04",
+   "sku": "AGS04",
+   "price": 138,
+   "type": "simple",
+   "categoryIds": [
+    479,
+    356
+   ],
+   "images": [
+    "https://kornfieldonline.com/wp-content/uploads/2024/04/AGS04-98e35859.png"
+   ],
+   "shortDescription": "",
+   "attributes": []
+  },
+  {
+   "id": 1928,
+   "slug": "star-sculptures-awards-8c3101",
+   "name": "Star Sculpture – 8C3101",
+   "sku": "8C3101",
+   "price": 115,
+   "type": "simple",
+   "categoryIds": [
+    356,
+    467
+   ],
+   "images": [
+    "https://kornfieldonline.com/wp-content/uploads/2024/04/8C3101-9f6bcafd.png"
+   ],
+   "shortDescription": "",
+   "attributes": []
+  },
+  {
+   "id": 1920,
+   "slug": "star-sculptures-awards-cry259",
+   "name": "Star Sculpture – CRY259",
+   "sku": "CRY259",
+   "price": 274,
+   "type": "simple",
+   "categoryIds": [
+    356,
+    467
+   ],
+   "images": [
+    "https://kornfieldonline.com/wp-content/uploads/2024/04/CRY259-51464ec3.png"
+   ],
+   "shortDescription": "",
+   "attributes": []
+  },
+  {
+   "id": 1904,
+   "slug": "star-sculptures-awards-ast8gd",
+   "name": "Star Sculpture – AST8GD",
+   "sku": "AST8GD",
+   "price": 123.5,
+   "type": "simple",
+   "categoryIds": [
+    356,
+    467
+   ],
+   "images": [
+    "https://kornfieldonline.com/wp-content/uploads/2024/04/AST8GD-09652041.png"
+   ],
+   "shortDescription": "",
+   "attributes": []
+  },
+  {
+   "id": 1892,
+   "slug": "gavels-eagle-sculptures-awards-8c3104",
+   "name": "Eagle Sculpture – 8C3104",
+   "sku": "8C3104",
+   "price": 270,
+   "type": "simple",
+   "categoryIds": [
+    356,
+    465
+   ],
+   "images": [
+    "https://kornfieldonline.com/wp-content/uploads/2024/04/8C3104-b6981473.png"
+   ],
+   "shortDescription": "",
+   "attributes": []
+  },
+  {
+   "id": 1888,
+   "slug": "gavels-eagle-sculptures-awards-egl80ag",
+   "name": "Eagle Sculpture – EGL80AG",
+   "sku": "EGL80AG",
+   "price": 66,
+   "type": "simple",
+   "categoryIds": [
+    356,
+    465
+   ],
+   "images": [
+    "https://kornfieldonline.com/wp-content/uploads/2024/04/EGL80AG-23e0a747.png"
+   ],
+   "shortDescription": "",
+   "attributes": []
+  },
+  {
+   "id": 1884,
+   "slug": "gavels-gavel-sets-awards-8c2404",
+   "name": "Gavel Set – 8C2404",
+   "sku": "8C2404",
+   "price": 154,
+   "type": "simple",
+   "categoryIds": [
+    356,
+    464
+   ],
+   "images": [
+    "https://kornfieldonline.com/wp-content/uploads/2024/04/8C2404-c2419639.png"
+   ],
+   "shortDescription": "",
+   "attributes": []
+  },
+  {
+   "id": 1882,
+   "slug": "gavels-gavel-sets-awards-pfds10a",
+   "name": "Gavel Set – PFDS10A",
+   "sku": "PFDS10A",
+   "price": 388,
+   "type": "simple",
+   "categoryIds": [
+    356,
+    464
+   ],
+   "images": [
+    "https://kornfieldonline.com/wp-content/uploads/2024/04/PFDS10A-4f4c3dd3.png"
+   ],
+   "shortDescription": "",
+   "attributes": []
+  },
+  {
+   "id": 1880,
+   "slug": "clocks-awards-t154",
+   "name": "Clock Award – T154",
+   "sku": "T154",
+   "price": 146,
+   "type": "simple",
+   "categoryIds": [
+    356,
+    457
+   ],
+   "images": [
+    "https://kornfieldonline.com/wp-content/uploads/2024/04/T154-a09ac345.jpg"
+   ],
+   "shortDescription": "",
+   "attributes": []
+  },
+  {
+   "id": 1870,
+   "slug": "clocks-awards-t007",
+   "name": "Clock Award – T007",
+   "sku": "T007",
+   "price": 168,
+   "type": "simple",
+   "categoryIds": [
+    356,
+    457
+   ],
+   "images": [
+    "https://kornfieldonline.com/wp-content/uploads/2024/04/T007-0a8078d4.jpg"
+   ],
+   "shortDescription": "",
+   "attributes": []
+  },
+  {
+   "id": 1858,
+   "slug": "clocks-awards-gp02",
+   "name": "Clock Award – GP02",
+   "sku": "GP02",
+   "price": 320,
+   "type": "simple",
+   "categoryIds": [
+    356,
+    457
+   ],
+   "images": [
+    "https://kornfieldonline.com/wp-content/uploads/2024/04/GP02-bb8efc48.jpg"
+   ],
+   "shortDescription": "",
+   "attributes": []
+  },
+  {
+   "id": 1846,
+   "slug": "clocks-awards-cry171",
+   "name": "Clock Award – CRY171",
+   "sku": "CRY171",
+   "price": 145,
+   "type": "simple",
+   "categoryIds": [
+    356,
+    457
+   ],
+   "images": [
+    "https://kornfieldonline.com/wp-content/uploads/2024/04/CRY171-d82aae97.png"
+   ],
+   "shortDescription": "",
+   "attributes": []
+  },
+  {
+   "id": 1838,
+   "slug": "acrylic-awards-8c5605",
+   "name": "Acrylic Award – 8C5605",
+   "sku": "8C5605",
+   "price": 78,
+   "type": "simple",
+   "categoryIds": [
+    419,
+    356
+   ],
+   "images": [
+    "https://kornfieldonline.com/wp-content/uploads/2024/04/8C5605-b684888d.png"
+   ],
+   "shortDescription": "",
+   "attributes": []
+  },
+  {
+   "id": 1834,
+   "slug": "acrylic-awards-8c5604a",
+   "name": "Acrylic Award – 8C5604A",
+   "sku": "8C5604A",
+   "price": 36,
+   "type": "simple",
+   "categoryIds": [
+    419,
+    356
+   ],
+   "images": [
+    "https://kornfieldonline.com/wp-content/uploads/2024/04/8C5604A-22283553.png"
+   ],
+   "shortDescription": "",
+   "attributes": []
+  },
+  {
+   "id": 1826,
+   "slug": "acrylic-awards-8c5602a",
+   "name": "Acrylic Award – 8C5602A",
+   "sku": "8C5602A",
+   "price": 28,
+   "type": "simple",
+   "categoryIds": [
+    419,
+    356
+   ],
+   "images": [
+    "https://kornfieldonline.com/wp-content/uploads/2024/04/8C5602A-84b4335e.png"
+   ],
+   "shortDescription": "",
+   "attributes": []
+  },
+  {
+   "id": 1820,
+   "slug": "acrylic-awards-wea3s",
+   "name": "Acrylic Award – WEA3S",
+   "sku": "WEA3S",
+   "price": 78,
+   "type": "simple",
+   "categoryIds": [
+    419,
+    356
+   ],
+   "images": [
+    "https://kornfieldonline.com/wp-content/uploads/2024/04/WEA3S-c5a817c7.png"
+   ],
+   "shortDescription": "",
+   "attributes": []
+  },
+  {
+   "id": 1818,
+   "slug": "acrylic-awards-wea3g",
+   "name": "Acrylic Award – WEA3G",
+   "sku": "WEA3G",
+   "price": 78,
+   "type": "simple",
+   "categoryIds": [
+    419,
+    356
+   ],
+   "images": [
+    "https://kornfieldonline.com/wp-content/uploads/2024/04/WEA3G-ea9aaa3d.png"
+   ],
+   "shortDescription": "",
+   "attributes": []
+  },
+  {
+   "id": 1232,
+   "slug": "crystal-awards-ex003",
+   "name": "Crystal Award – EX003",
+   "sku": "EX003",
+   "price": 244,
+   "type": "simple",
+   "categoryIds": [
+    356,
+    397
+   ],
+   "images": [
+    "https://kornfieldonline.com/wp-content/uploads/2024/04/EX003-9db6c18f.png"
+   ],
+   "shortDescription": "",
+   "attributes": []
+  },
+  {
+   "id": 1230,
+   "slug": "crystal-awards-ex001",
+   "name": "Crystal Award – EX001",
+   "sku": "EX001",
+   "price": 198,
+   "type": "simple",
+   "categoryIds": [
+    356,
+    397
+   ],
+   "images": [
+    "https://kornfieldonline.com/wp-content/uploads/2024/04/EX001-1edb07f9.png"
+   ],
+   "shortDescription": "",
+   "attributes": []
+  },
+  {
+   "id": 1228,
+   "slug": "crystal-awards-cry90",
+   "name": "Crystal Award – CRY90",
+   "sku": "CRY90",
+   "price": 214,
+   "type": "simple",
+   "categoryIds": [
+    356,
+    397
+   ],
+   "images": [
+    "https://kornfieldonline.com/wp-content/uploads/2024/04/CRY90-5effd553.png"
+   ],
+   "shortDescription": "",
+   "attributes": []
+  },
+  {
+   "id": 1226,
+   "slug": "crystal-awards-cry89",
+   "name": "Crystal Award – CRY89",
+   "sku": "CRY89",
+   "price": 144,
+   "type": "simple",
+   "categoryIds": [
+    356,
+    397
+   ],
+   "images": [
+    "https://kornfieldonline.com/wp-content/uploads/2024/04/CRY89-9841d933.png"
+   ],
+   "shortDescription": "",
+   "attributes": []
+  },
+  {
+   "id": 1224,
+   "slug": "crystal-awards-cry88",
+   "name": "Crystal Award – CRY88",
+   "sku": "CRY88",
+   "price": 130,
+   "type": "simple",
+   "categoryIds": [
+    356,
+    397
+   ],
+   "images": [
+    "https://kornfieldonline.com/wp-content/uploads/2024/04/CRY88-99829aad.png"
+   ],
+   "shortDescription": "",
+   "attributes": []
+  },
+  {
+   "id": 970,
+   "slug": "product-112",
+   "name": "Glass Award – 8C4703",
+   "sku": "8C4703",
+   "price": 391,
+   "type": "simple",
+   "categoryIds": [
+    356,
+    357
+   ],
+   "images": [
+    "https://kornfieldonline.com/wp-content/uploads/2024/04/8C4703-e6dd047b.png"
+   ],
+   "shortDescription": "",
+   "attributes": []
+  },
+  {
+   "id": 968,
+   "slug": "product-111",
+   "name": "Glass Award – 8C4702",
+   "sku": "8C4702",
+   "price": 299,
+   "type": "simple",
+   "categoryIds": [
+    356,
+    357
+   ],
+   "images": [
+    "https://kornfieldonline.com/wp-content/uploads/2024/04/8C4702-d4a5aa09.png"
+   ],
+   "shortDescription": "",
+   "attributes": []
+  },
+  {
+   "id": 966,
+   "slug": "product-110",
+   "name": "Glass Award – 8C4701",
+   "sku": "8C4701",
+   "price": 239,
+   "type": "simple",
+   "categoryIds": [
+    356,
+    357
+   ],
+   "images": [
+    "https://kornfieldonline.com/wp-content/uploads/2024/04/8C4701-094dc85d.png"
+   ],
+   "shortDescription": "",
+   "attributes": []
+  },
+  {
+   "id": 964,
+   "slug": "product-109",
+   "name": "Glass Award – VYG12",
+   "sku": "VYG12",
+   "price": 128,
+   "type": "simple",
+   "categoryIds": [
+    356,
+    357
+   ],
+   "images": [
+    "https://kornfieldonline.com/wp-content/uploads/2024/04/VYG12-b0ff5485.png"
+   ],
+   "shortDescription": "",
+   "attributes": []
+  },
+  {
+   "id": 960,
+   "slug": "product-107",
+   "name": "Glass Award – SRG11",
+   "sku": "SRG11",
+   "price": 168,
+   "type": "simple",
+   "categoryIds": [
+    356,
+    357
+   ],
+   "images": [
+    "https://kornfieldonline.com/wp-content/uploads/2024/04/SRG11-c24efac0.png"
+   ],
+   "shortDescription": "",
+   "attributes": []
+  },
+  {
+   "id": 584,
+   "slug": "custom-design",
+   "name": "Custom Shirts",
+   "sku": null,
+   "price": 5,
+   "type": "variable",
+   "categoryIds": [
+    355
+   ],
+   "images": [
+    "https://kornfieldonline.com/wp-content/uploads/2024/03/p_0a0607.png"
+   ],
+   "shortDescription": "",
+   "attributes": []
+  },
+  {
+   "id": 397,
+   "slug": "posters",
+   "name": "Posters",
+   "sku": null,
+   "price": 149,
+   "type": "fixed",
+   "categoryIds": [
+    264
+   ],
+   "images": [
+    "https://kornfieldonline.com/wp-content/uploads/2020/05/posters_4_c.jpg"
+   ],
+   "shortDescription": "",
+   "attributes": []
+  },
+  {
+   "id": 390,
+   "slug": "postcards",
+   "name": "Postcards",
+   "sku": null,
+   "price": 68,
+   "type": "fixed",
+   "categoryIds": [
+    263
+   ],
+   "images": [
+    "https://kornfieldonline.com/wp-content/uploads/2020/05/HAPPY-HOLIDAYS-A5-6_Page_1-scaled-e1590140608821.jpg"
+   ],
+   "shortDescription": "",
+   "attributes": []
+  },
+  {
+   "id": 385,
+   "slug": "labels",
+   "name": "Labels",
+   "sku": null,
+   "price": 80,
+   "type": "fixed",
+   "categoryIds": [
+    257
+   ],
+   "images": [
+    "https://kornfieldonline.com/wp-content/uploads/2020/05/packaging_labels_9_c.jpg"
+   ],
+   "shortDescription": "",
+   "attributes": []
+  },
+  {
+   "id": 384,
+   "slug": "flyers",
+   "name": "Flyers",
+   "sku": null,
+   "price": 79,
+   "type": "fixed",
+   "categoryIds": [
+    256
+   ],
+   "images": [
+    "https://kornfieldonline.com/wp-content/uploads/2020/05/flyers_1_c.jpg"
+   ],
+   "shortDescription": "",
+   "attributes": []
+  },
+  {
+   "id": 382,
+   "slug": "door-hangers",
+   "name": "Door Hangers",
+   "sku": null,
+   "price": 1.11,
+   "type": "fixed",
+   "categoryIds": [
+    254
+   ],
+   "images": [],
+   "shortDescription": "",
+   "attributes": []
+  },
+  {
+   "id": 380,
+   "slug": "plastic-cards",
+   "name": "Plastic Cards",
+   "sku": null,
+   "price": 183,
+   "type": "fixed",
+   "categoryIds": [
+    252
+   ],
+   "images": [
+    "https://kornfieldonline.com/wp-content/uploads/2020/05/business_card_laminated_1_c.jpg"
+   ],
+   "shortDescription": "",
+   "attributes": []
+  },
+  {
+   "id": 379,
+   "slug": "business-cards",
+   "name": "Business Cards",
+   "sku": null,
+   "price": 34,
+   "type": "fixed",
+   "categoryIds": [
+    252
+   ],
+   "images": [
+    "https://kornfieldonline.com/wp-content/uploads/2020/05/business_1_c.jpg"
+   ],
+   "shortDescription": "",
+   "attributes": []
+  },
+  {
+   "id": 377,
+   "slug": "brochures",
+   "name": "Brochures",
+   "sku": null,
+   "price": 229,
+   "type": "fixed",
+   "categoryIds": [
+    250
+   ],
+   "images": [
+    "https://kornfieldonline.com/wp-content/uploads/2020/05/brochures_1_c.jpg"
+   ],
+   "shortDescription": "",
+   "attributes": []
+  },
+  {
+   "id": 359,
+   "slug": "banner",
+   "name": "Banner",
+   "sku": null,
+   "price": 8,
+   "type": "area",
+   "categoryIds": [
+    249
+   ],
+   "images": [
+    "https://kornfieldonline.com/wp-content/uploads/2020/05/banner_1_c.jpg"
+   ],
+   "shortDescription": "",
+   "attributes": []
+  }
+ ]
+}

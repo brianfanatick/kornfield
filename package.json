@@ -1,0 +1,15 @@
+{
+  "name": "kornfield",
+  "private": true,
+  "description": "Kornfield Printing platform: web app (PWA), mobile app, shared code, database",
+  "workspaces": ["apps/*", "packages/*"],
+  "scripts": {
+    "dev": "npm run dev -w @kornfield/web",
+    "build": "npm run build -w @kornfield/web",
+    "typecheck": "npm run typecheck --workspaces --if-present",
+    "lint": "npm run lint --workspaces --if-present",
+    "test": "npm run test --workspaces --if-present",
+    "import:woo": "npm run import:woo -w @kornfield/web"
+  },
+  "engines": { "node": ">=20" }
+}
