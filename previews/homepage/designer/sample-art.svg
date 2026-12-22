@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="1000" viewBox="0 0 1000 1000">
+  <defs>
+    <path id="top" d="M150 500 A350 350 0 0 1 850 500"/>
+    <path id="bot" d="M120 500 A380 380 0 0 0 880 500"/>
+  </defs>
+  <circle cx="500" cy="500" r="470" fill="#0b2b57"/>
+  <circle cx="500" cy="500" r="440" fill="none" stroke="#c0a05f" stroke-width="14"/>
+  <circle cx="500" cy="500" r="300" fill="#fff"/>
+  <text font-family="Arial Black,Arial,sans-serif" font-weight="900" font-size="92" fill="#fff" letter-spacing="10"><textPath href="#top" startOffset="50%" text-anchor="middle">KORNFIELD</textPath></text>
+  <text font-family="Arial,sans-serif" font-weight="700" font-size="56" fill="#c0a05f" letter-spacing="14" dominant-baseline="hanging"><textPath href="#bot" startOffset="50%" text-anchor="middle">ATLANTA · SINCE 1972</textPath></text>
+  <g fill="none" stroke-linecap="round" transform="rotate(-6 500 500)">
+    <ellipse cx="500" cy="330" rx="200" ry="44" stroke="#0069a8" stroke-width="30"/>
+    <ellipse cx="490" cy="400" rx="178" ry="38" stroke="#842681" stroke-width="30"/>
+    <ellipse cx="505" cy="465" rx="150" ry="32" stroke="#00aeef" stroke-width="24"/>
+    <ellipse cx="495" cy="525" rx="122" ry="27" stroke="#d71f26" stroke-width="22"/>
+    <ellipse cx="505" cy="582" rx="94" ry="21" stroke="#f9c412" stroke-width="20"/>
+    <ellipse cx="500" cy="632" rx="66" ry="15" stroke="#f08523" stroke-width="16"/>
+    <path d="M500 660 q-30 20 10 34 q30 12 -6 40" stroke="#0a7c3f" stroke-width="14"/>
+  </g>
+</svg>

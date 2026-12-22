@@ -1,0 +1,122 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>T-shirt designer demo</title>
+<meta name="claude:search" content="A 3D t-shirt designer demo for a print shop. Customers upload artwork, pick a shirt color, choose a placement like full front or left chest, then drag, resize and rotate the design on a rotating 3D shirt while print size in inches and print quality are shown. Similar to an online custom apparel designer or product customizer.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Source+Sans+3:wght@400;600;700&display=swap" rel="stylesheet">
+<style>
+:root{--navy:#0d2b5a;--blue:#0083C0;--blue2:#006A9C;--gold:#c0a05f;--gold2:#a98a47;--ink:#1f2933;--mute:#56606d;--line:#dfe4ec;--bg:#fff;--soft:#eef2f6}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.5 "Source Sans 3",system-ui,sans-serif;overflow-x:clip}
+header{display:flex;align-items:center;gap:14px;padding:10px 20px;border-bottom:1px solid var(--line);background:#fff}
+header img{width:40px}
+header b{font-size:19px;color:var(--navy)}
+header span{color:var(--mute);font-size:14px}
+header .demo{margin-left:auto;background:#fff5dc;color:#6b531c;border:1px solid #ecd9a6;border-radius:999px;padding:3px 12px;font-size:13px}
+main{display:grid;grid-template-columns:minmax(0,1fr) 380px;min-height:calc(100vh - 61px)}
+#stage{position:relative;background:radial-gradient(ellipse at 50% 38%,#fff 0,#e9eef4 70%);min-height:520px;touch-action:none;overflow:hidden}
+#stage canvas{display:block;width:100%;height:100%;position:absolute;inset:0;cursor:grab}
+#stage.grab canvas{cursor:move}#stage.dragging canvas{cursor:grabbing}
+#view{position:absolute;left:50%;bottom:16px;transform:translateX(-50%);display:flex;gap:6px;background:#fff;border:1px solid var(--line);border-radius:999px;padding:4px;box-shadow:0 4px 16px rgba(13,43,90,.08)}
+#view button{border:0;background:none;padding:0 16px;min-height:40px;border-radius:999px;font:600 14px inherit;font-family:inherit;color:var(--navy);cursor:pointer}
+#view button:hover{background:var(--soft)}
+.hint{position:absolute;top:14px;left:16px;right:16px;font-size:14px;color:var(--mute);pointer-events:none}
+#empty{position:absolute;inset:auto 0 80px;text-align:center;color:var(--mute)}
+aside{border-left:1px solid var(--line);padding:18px 20px 28px;overflow:auto;max-height:calc(100vh - 61px);display:grid;gap:22px;align-content:start}
+h2{font-size:15px;margin:0 0 8px;color:var(--navy);display:flex;justify-content:space-between;align-items:baseline;gap:8px}
+h2 small{font-weight:400;color:var(--mute);font-size:13px}
+#drop{border:2px dashed #b9c6d6;border-radius:12px;padding:16px;text-align:center;background:#f8fafc;transition:.15s}
+#drop.over{border-color:var(--blue);background:#e9f5fb}
+#drop p{margin:6px 0 0;font-size:13px;color:var(--mute)}
+#artname{display:block;margin-top:8px;font-size:14px;font-weight:600;overflow-wrap:anywhere}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:6px;min-height:44px;padding:0 18px;border-radius:8px;border:2px solid transparent;font:700 15px "Source Sans 3",sans-serif;cursor:pointer}
+.primary{background:var(--blue);color:#fff}.primary:hover{background:var(--blue2)}
+.gold{background:var(--gold);color:#fff;width:100%}.gold:hover{background:var(--gold2)}
+.ghost{background:#fff;border-color:var(--line);color:var(--navy)}.ghost:hover{border-color:#b9c6d6}
+.link{background:none;border:0;color:var(--blue2);font:600 14px "Source Sans 3",sans-serif;cursor:pointer;padding:8px 4px;text-decoration:underline}
+button:disabled{opacity:.45;cursor:not-allowed}
+:focus-visible{outline:3px solid var(--gold);outline-offset:2px}
+#swatches{display:flex;flex-wrap:wrap;gap:10px}
+#swatches button{width:36px;height:36px;border-radius:50%;background:var(--c);border:1px solid rgba(0,0,0,.18);cursor:pointer;box-shadow:inset 0 -3px 6px rgba(0,0,0,.12)}
+#swatches button[aria-pressed=true]{outline:3px solid var(--blue);outline-offset:2px}
+.seg{display:grid;grid-template-columns:1fr 1fr;background:var(--soft);border-radius:10px;padding:4px;gap:4px;margin-bottom:10px}
+.seg button{min-height:40px;border:0;border-radius:8px;background:none;font:600 15px "Source Sans 3",sans-serif;color:var(--mute);cursor:pointer}
+.seg button[aria-pressed=true]{background:#fff;color:var(--navy);box-shadow:0 1px 4px rgba(0,0,0,.1)}
+#presets{display:flex;flex-wrap:wrap;gap:8px}
+#presets button{min-height:40px;padding:0 14px;border-radius:999px;border:1.5px solid var(--line);background:#fff;font:600 14px "Source Sans 3",sans-serif;color:var(--ink);cursor:pointer}
+#presets button[aria-pressed=true]{border-color:var(--blue);background:#e9f5fb;color:var(--blue2)}
+label.r{display:grid;gap:2px;font-size:14px;margin-bottom:10px}
+label.r span{display:flex;justify-content:space-between;color:var(--mute)}
+label.r b{color:var(--ink)}
+input[type=range]{width:100%;accent-color:var(--blue);height:32px}
+.row{display:flex;gap:10px;flex-wrap:wrap;align-items:center}
+.chk{display:flex;gap:8px;align-items:center;font-size:14px;color:var(--mute);min-height:32px}
+.chk input{width:18px;height:18px;accent-color:var(--blue)}
+.dpi{border-radius:10px;padding:10px 12px;font-size:14px;background:var(--soft);color:var(--mute)}
+.dpi.good{background:#e6f5ec;color:#1d6b3c}.dpi.ok{background:#fff5dc;color:#6b531c}.dpi.bad{background:#fde8e8;color:#9b1c1c}
+dl{display:grid;grid-template-columns:auto 1fr;gap:4px 14px;margin:0;font-size:14px}
+dt{color:var(--mute)}dd{margin:0;font-weight:600;overflow-wrap:anywhere}
+.muted{color:var(--mute);font-size:14px;margin:0}
+.card{border:1px solid var(--line);border-radius:12px;padding:14px}
+.note{font-size:13px;color:var(--mute);margin:8px 0 0}
+#toast{position:fixed;left:50%;bottom:24px;transform:translate(-50%,20px);opacity:0;background:var(--ink);color:#fff;padding:12px 18px;border-radius:10px;max-width:min(92vw,460px);font-size:14px;transition:.25s;pointer-events:none;z-index:5}
+#toast.on{opacity:1;transform:translate(-50%,0)}
+@media(max-width:860px){main{grid-template-columns:minmax(0,1fr)}#stage{min-height:62vh}aside{border-left:0;border-top:1px solid var(--line);max-height:none}header span{display:none}}
+@media(prefers-reduced-motion:reduce){*{transition:none!important}}
+</style>
+</head>
+<body>
+<header><img src="logo-mark.png" alt="Kornfield logo"><b>Design your tee</b><span>Upload your artwork and place it exactly where you want it.</span><em class="demo">Demo</em></header>
+<main>
+ <section id="stage" aria-label="3D shirt preview">
+  <p class="hint">Drag your design to move it. Drag the background to turn the shirt.</p>
+  <p id="empty">Upload artwork to see it on the shirt.</p>
+  <div id="view"><button type="button" data-v="front">Front</button><button type="button" data-v="back">Back</button></div>
+ </section>
+ <aside>
+  <div>
+   <h2>1. Your artwork</h2>
+   <div id="drop">
+    <label class="btn primary" for="file">Upload artwork</label>
+    <input id="file" type="file" accept="image/png,image/jpeg,image/svg+xml,image/webp" hidden>
+    <p>or drop a PNG, JPG or SVG here</p>
+    <span id="artname"></span>
+    <button type="button" class="link" id="sample">Use the sample design</button>
+   </div>
+  </div>
+  <div>
+   <h2>2. Shirt color <small id="colorname"></small></h2>
+   <div id="swatches"></div>
+  </div>
+  <div>
+   <h2>3. Placement <small id="areav"></small></h2>
+   <div class="seg" id="sides"><button type="button" data-side="front">Front</button><button type="button" data-side="back">Back</button></div>
+   <div id="presets"></div>
+  </div>
+  <div>
+   <h2>4. Size and position</h2>
+   <label class="r"><span>Print width <b id="sizev"></b></span><input id="size" type="range" min="1" max="12" step="0.25" aria-label="Print width in inches"></label>
+   <label class="r"><span>Rotation <b id="rotv"></b></span><input id="rot" type="range" min="-45" max="45" step="1" aria-label="Rotation in degrees"></label>
+   <div class="row"><button type="button" class="btn ghost" id="center">Center it</button><button type="button" class="btn ghost" id="reset">Reset</button></div>
+   <label class="chk"><input type="checkbox" id="guides" checked> Show print area</label>
+   <p class="note">Arrow keys nudge the design by ¼″ (hold Shift for 1″).</p>
+  </div>
+  <div>
+   <h2>Print quality</h2>
+   <div id="dpi" class="dpi"></div>
+  </div>
+  <div class="card">
+   <h2>Your placement</h2>
+   <div id="summary"></div>
+   <p class="note">Sizes are for an adult large tee.</p>
+   <button type="button" class="btn gold" id="quote" style="margin-top:12px">Add to quote</button>
+  </div>
+ </aside>
+</main>
+<div id="toast" role="status" aria-live="polite"></div>
+<script type="module" src="app.js"></script>
+</body>
+</html>
