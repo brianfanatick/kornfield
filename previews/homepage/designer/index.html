@@ -3,8 +3,8 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
-<title>T-shirt designer demo</title>
-<meta name="claude:search" content="A 3D t-shirt designer demo for a print shop. Customers upload artwork, pick a shirt color, choose a placement like full front or left chest, then drag, resize and rotate the design on a rotating 3D shirt while print size in inches and print quality are shown. Similar to an online custom apparel designer or product customizer.">
+<title>Apparel designer demo</title>
+<meta name="claude:search" content="A 3D apparel designer demo for a print shop. Customers pick a t-shirt, polo, hoodie or crewneck, upload artwork, pick a color, choose a placement like full front or left chest, then drag, resize and rotate the design on a rotating 3D shirt while print size in inches and print quality are shown. Similar to an online custom apparel designer or product customizer.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link href="https://fonts.googleapis.com/css2?family=Source+Sans+3:wght@400;600;700&display=swap" rel="stylesheet">
 <style>
@@ -47,9 +47,9 @@ button:disabled{opacity:.45;cursor:not-allowed}
 .seg{display:grid;grid-template-columns:1fr 1fr;background:var(--soft);border-radius:10px;padding:4px;gap:4px;margin-bottom:10px}
 .seg button{min-height:40px;border:0;border-radius:8px;background:none;font:600 15px "Source Sans 3",sans-serif;color:var(--mute);cursor:pointer}
 .seg button[aria-pressed=true]{background:#fff;color:var(--navy);box-shadow:0 1px 4px rgba(0,0,0,.1)}
-#presets{display:flex;flex-wrap:wrap;gap:8px}
-#presets button{min-height:40px;padding:0 14px;border-radius:999px;border:1.5px solid var(--line);background:#fff;font:600 14px "Source Sans 3",sans-serif;color:var(--ink);cursor:pointer}
-#presets button[aria-pressed=true]{border-color:var(--blue);background:#e9f5fb;color:var(--blue2)}
+#presets,.chips{display:flex;flex-wrap:wrap;gap:8px}
+#presets button,.chips button{min-height:40px;padding:0 14px;border-radius:999px;border:1.5px solid var(--line);background:#fff;font:600 14px "Source Sans 3",sans-serif;color:var(--ink);cursor:pointer}
+#presets button[aria-pressed=true],.chips button[aria-pressed=true]{border-color:var(--blue);background:#e9f5fb;color:var(--blue2)}
 label.r{display:grid;gap:2px;font-size:14px;margin-bottom:10px}
 label.r span{display:flex;justify-content:space-between;color:var(--mute)}
 label.r b{color:var(--ink)}
@@ -71,7 +71,7 @@ dt{color:var(--mute)}dd{margin:0;font-weight:600;overflow-wrap:anywhere}
 </style>
 </head>
 <body>
-<header><img src="logo-mark.png" alt="Kornfield logo"><b>Design your tee</b><span>Upload your artwork and place it exactly where you want it.</span><em class="demo">Demo</em></header>
+<header><img src="logo-mark.png" alt="Kornfield logo"><b>Design your apparel</b><span>Upload your artwork and place it exactly where you want it.</span><em class="demo">Demo</em></header>
 <main>
  <section id="stage" aria-label="3D shirt preview">
   <p class="hint">Drag your design to move it. Drag the background to turn the shirt.</p>
@@ -81,7 +81,11 @@ dt{color:var(--mute)}dd{margin:0;font-weight:600;overflow-wrap:anywhere}
  </section>
  <aside>
   <div>
-   <h2>1. Your artwork</h2>
+   <h2>1. Garment</h2>
+   <div id="products" class="chips"></div>
+  </div>
+  <div>
+   <h2>2. Your artwork</h2>
    <div id="drop">
     <label class="btn primary" for="file">Upload artwork</label>
     <input id="file" type="file" accept="image/png,image/jpeg,image/svg+xml,image/webp" hidden>
@@ -91,16 +95,16 @@ dt{color:var(--mute)}dd{margin:0;font-weight:600;overflow-wrap:anywhere}
    </div>
   </div>
   <div>
-   <h2>2. Shirt color <small id="colorname"></small></h2>
+   <h2>3. Color <small id="colorname"></small></h2>
    <div id="swatches"></div>
   </div>
   <div>
-   <h2>3. Placement <small id="areav"></small></h2>
+   <h2>4. Placement <small id="areav"></small></h2>
    <div class="seg" id="sides"><button type="button" data-side="front">Front</button><button type="button" data-side="back">Back</button></div>
    <div id="presets"></div>
   </div>
   <div>
-   <h2>4. Size and position</h2>
+   <h2>5. Size and position</h2>
    <label class="r"><span>Print width <b id="sizev"></b></span><input id="size" type="range" min="1" max="12" step="0.25" aria-label="Print width in inches"></label>
    <label class="r"><span>Rotation <b id="rotv"></b></span><input id="rot" type="range" min="-45" max="45" step="1" aria-label="Rotation in degrees"></label>
    <div class="row"><button type="button" class="btn ghost" id="center">Center it</button><button type="button" class="btn ghost" id="reset">Reset</button></div>
@@ -114,10 +118,10 @@ dt{color:var(--mute)}dd{margin:0;font-weight:600;overflow-wrap:anywhere}
   <div class="card">
    <h2>Your placement</h2>
    <div id="summary"></div>
-   <p class="note">Sizes are for an adult tee with a 20″ chest.</p>
+   <p class="note">Sizes are for an adult size large.</p>
    <button type="button" class="btn gold" id="quote" style="margin-top:12px">Add to quote</button>
   </div>
- <p class="credit">3D shirt: <a href="https://sketchfab.com/3d-models/t-shirt-c1a3e5eb9b5445f4b7d4be82f1127eba">"T Shirt"</a> by <a href="https://sketchfab.com/funlab117">funlab117</a>, licensed <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a>, resized.</p>
+ <p class="credit" id="credit"></p>
  </aside>
 </main>
 <div id="toast" role="status" aria-live="polite"></div>

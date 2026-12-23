@@ -11,26 +11,42 @@ const COLORS = [
   ['White', '#f4f4f1'], ['Black', '#1c1e21'], ['Navy', '#1f2b4d'], ['Royal blue', '#2353a8'],
   ['Red', '#b52330'], ['Heather gray', '#a9abae'], ['Forest green', '#25472f'], ['Gold', '#dba62a'],
 ];
-// print areas, measured down from the bottom of the collar (dy) — turned into absolute inches once the model loads
-const PRESET_DEFS = {
+// Print areas are measured down from the collar (dy) and turned into absolute inches once a model loads.
+const TEE_PRESETS = {
   'full-front': { side: 'front', label: 'Full front', area: { x: -6, dy: 3, w: 12, h: 14 }, width: 10, cx: 0, cdy: 8 },
   'center-chest': { side: 'front', label: 'Center chest', area: { x: -5.5, dy: 3, w: 11, h: 6 }, width: 8, cx: 0, cdy: 5.75 },
   'left-chest': { side: 'front', label: 'Left chest', area: { x: 2.5, dy: 2.5, w: 4.5, h: 4.5 }, width: 3.5, cx: 4.75, cdy: 4.75 },
   'full-back': { side: 'back', label: 'Full back', area: { x: -6, dy: 3, w: 12, h: 15 }, width: 11, cx: 0, cdy: 9 },
   'upper-back': { side: 'back', label: 'Upper back', area: { x: -5, dy: 1.25, w: 10, h: 3.5 }, width: 7, cx: 0, cdy: 3 },
 };
-const PRESETS = {};
+const PRODUCTS = {
+  tee: { label: 'T-shirt', file: 'tshirt.glb', chest: 20, length: 30.5, straighten: true, presets: TEE_PRESETS,
+    credit: '3D T-shirt: <a href="https://sketchfab.com/3d-models/t-shirt-c1a3e5eb9b5445f4b7d4be82f1127eba">"T Shirt"</a> by <a href="https://sketchfab.com/funlab117">funlab117</a>, licensed <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a>, resized.' },
+  polo: { label: 'Polo', file: 'polo.glb', height: 30.5, trim: /button|Material115145|PT_FABRIC/i, presets: {
+    'right-chest': { side: 'front', label: 'Right chest', area: { x: -7, dy: 2.75, w: 4.5, h: 4.5 }, width: 3.5, cx: -4.75, cdy: 5 },
+    'full-back': { side: 'back', label: 'Full back', area: { x: -6, dy: 3.5, w: 12, h: 14 }, width: 11, cx: 0, cdy: 9.5 },
+    'upper-back': { side: 'back', label: 'Upper back', area: { x: -5, dy: 1.5, w: 10, h: 3.5 }, width: 7, cx: 0, cdy: 3.25 },
+  } },
+  hoodie: { label: 'Hoodie', file: 'hoodie.glb', chest: 22, collarBack: 12, presets: {
+    'full-front': { side: 'front', label: 'Front (above pocket)', area: { x: -6, dy: 2.5, w: 12, h: 9 }, width: 10, cx: 0, cdy: 6.5 },
+    'left-chest': { side: 'front', label: 'Left chest', area: { x: 2.5, dy: 2.5, w: 4.5, h: 4.5 }, width: 3.5, cx: 4.75, cdy: 4.75 },
+    'full-back': { side: 'back', label: 'Full back', area: { x: -6, dy: 2, w: 12, h: 14 }, width: 11, cx: 0, cdy: 8 },
+  } },
+  sweat: { label: 'Crewneck', file: 'sweatshirt.glb', height: 28.5, presets: TEE_PRESETS },
+};
+let PRESETS = {};
 const COLLAR = { front: 4, back: 1.5 };
-function buildPresets() {
-  for (const [id, d] of Object.entries(PRESET_DEFS)) {
+function buildPresets(prod) {
+  PRESETS = {};
+  for (const [id, d] of Object.entries(PRODUCTS[prod].presets)) {
     const c = COLLAR[d.side];
     PRESETS[id] = { ...d, area: { x: d.area.x, y: c + d.area.dy, w: d.area.w, h: d.area.h }, cy: c + d.cdy };
   }
 }
-buildPresets();
+buildPresets('tee');
 
 const state = {
-  color: COLORS[0][1], colorName: COLORS[0][0], preset: 'full-front',
+  product: 'tee', color: COLORS[0][1], colorName: COLORS[0][0], preset: 'full-front',
   art: null, cx: 0, cy: PRESETS['full-front'].cy, width: 10, rot: 0, guides: true,
 };
 
@@ -78,7 +94,6 @@ function drawSide(side) {
 }
 function redraw() {
   drawSide('front'); drawSide('back');
-  plain.color.set(state.color); rib.color.set(state.color).multiplyScalar(light(state.color) ? 0.9 : 1.15);
   updatePanel();
 }
 
@@ -96,72 +111,112 @@ scene.add(new THREE.HemisphereLight(0xffffff, 0x9aa3ad, 1.7));
 const key = new THREE.DirectionalLight(0xffffff, 1.9); key.position.set(30, 45, 70); scene.add(key);
 const rim = new THREE.DirectionalLight(0xffffff, 1.1); rim.position.set(-40, 20, -70); scene.add(rim);
 
-const shirt = new THREE.Group(); shirt.position.y = 15.3; scene.add(shirt);
-const mat = (side) => new THREE.MeshStandardMaterial({ map: tex[side].t, side: THREE.DoubleSide, roughness: 0.92, metalness: 0 });
-const plain = new THREE.MeshStandardMaterial({ color: state.color, side: THREE.DoubleSide, roughness: 0.95 });
-const rib = new THREE.MeshStandardMaterial({ color: state.color, side: THREE.DoubleSide, roughness: 1 });
-let front = null, back = null; const pickable = [];
+const shirt = new THREE.Group(); scene.add(shirt);
+const trimMat = new THREE.MeshStandardMaterial({ color: 0xf2f2f0, roughness: 0.5, side: THREE.DoubleSide });
+const models = {}; // product -> { group, zMid, box, collar }
+let shadow;
 
-// "T Shirt" by funlab117 (Sketchfab), CC BY 4.0. Scaled to an adult tee: 20" chest, about 30.5" long.
-const CHEST = 20, LENGTH = 30.5;
+// One material prints everything: surfaces facing forward read the front canvas, those facing back read the back one.
+function printMaterial(zMid) {
+  const m = new THREE.MeshStandardMaterial({ roughness: 0.92, metalness: 0, side: THREE.DoubleSide });
+  m.onBeforeCompile = (sh) => {
+    Object.assign(sh.uniforms, { frontMap: { value: tex.front.t }, backMap: { value: tex.back.t }, zMid: { value: zMid } });
+    sh.vertexShader = 'varying vec3 vPP; varying vec3 vPN;\n' + sh.vertexShader.replace('#include <begin_vertex>', '#include <begin_vertex>\nvPP = position; vPN = normal;');
+    sh.fragmentShader = 'uniform sampler2D frontMap; uniform sampler2D backMap; uniform float zMid; varying vec3 vPP; varying vec3 vPN;\n' +
+      sh.fragmentShader.replace('#include <map_fragment>', `
+        vec2 puv = vec2(0.5 + vPP.x / ${S.toFixed(1)}, 1.0 - (1.0 - vPP.y) / ${S.toFixed(1)});
+        bool isBack = vPN.z < 0.0 && vPP.z < zMid;
+        vec4 tc = isBack ? texture2D(backMap, puv) : texture2D(frontMap, puv);
+        diffuseColor *= sRGBTransferEOTF(tc);`);
+  };
+  return m;
+}
+
 const toFloat = (a) => { const f = new Float32Array(a.count * a.itemSize); for (let i = 0; i < a.count; i++) for (let k = 0; k < a.itemSize; k++) f[i * a.itemSize + k] = a.getComponent(i, k); return new THREE.BufferAttribute(f, a.itemSize); };
-new GLTFLoader().setMeshoptDecoder(MeshoptDecoder).load('tshirt.glb', (g) => {
-  g.scene.updateMatrixWorld(true);
-  const parts = [];
-  g.scene.traverse((o) => {
-    if (!o.isMesh) return;
-    const geo = o.geometry.clone();
-    for (const k of Object.keys(geo.attributes)) geo.setAttribute(k, toFloat(geo.attributes[k]));
-    geo.applyMatrix4(o.matrixWorld);
-    geo.computeBoundingBox();
-    parts.push(geo);
-  });
-  const all = new THREE.Box3(); parts.forEach((p) => all.union(p.boundingBox));
-  const size = (b) => b.getSize(new THREE.Vector3()), mid = (b) => b.getCenter(new THREE.Vector3());
-  const ribs = parts.filter((p) => size(p.boundingBox).y < (all.max.y - all.min.y) * 0.15);
-  const sleeves = parts.filter((p) => !ribs.includes(p) && Math.abs(mid(p.boundingBox).x) > (all.max.x - all.min.x) * 0.25);
-  // the model is posed at an angle: turn it so the line between the sleeves runs left to right
-  const [sa, sb] = sleeves.map((p) => mid(p.boundingBox)).sort((u, v) => u.x - v.x);
-  const turnY = new THREE.Matrix4().makeRotationY(Math.atan2(sb.z - sa.z, sb.x - sa.x));
-  all.makeEmpty();
-  for (const p of parts) { p.applyMatrix4(turnY); p.computeBoundingBox(); all.union(p.boundingBox); }
-  const body = parts.filter((p) => !ribs.includes(p) && !sleeves.includes(p));
-  const fr = body.filter((p) => mid(p.boundingBox).z > mid(all).z), bk = body.filter((p) => !fr.includes(p));
-  const bodyBox = new THREE.Box3(); body.forEach((p) => bodyBox.union(p.boundingBox));
-  const top = all.max.y, kx = CHEST / (bodyBox.max.x - bodyBox.min.x), ky = LENGTH / (top - bodyBox.min.y), kz = (kx + ky) / 2;
-  const m = new THREE.Matrix4().makeScale(kx, ky, kz).multiply(new THREE.Matrix4().makeTranslation(-mid(bodyBox).x, -top, -mid(bodyBox).z));
-  delete COLLAR.front; delete COLLAR.back;
-  for (const p of parts) {
-    p.applyMatrix4(m);
-    const isF = fr.includes(p), isB = bk.includes(p), mesh = new THREE.Mesh(p, isF ? mat('front') : isB ? mat('back') : ribs.includes(p) ? rib : plain);
-    if (isF || isB) { // flat projection from the front, in inches: 1" at the neck top
-      const pos = p.attributes.position, uv = new Float32Array(pos.count * 2);
-      let collar = -Infinity;
-      for (let i = 0; i < pos.count; i++) {
-        const x = pos.getX(i), y = pos.getY(i);
-        uv[i * 2] = 0.5 + x / S; uv[i * 2 + 1] = 1 - (1 - y) / S;
-        if (Math.abs(x) < 0.6) collar = Math.max(collar, y);
-      }
-      p.setAttribute('uv', new THREE.BufferAttribute(uv, 2));
-      const sd = isF ? 'front' : 'back';
-      COLLAR[sd] = Math.min(COLLAR[sd] ?? 99, Math.round((1 - collar) * 4) / 4);
-      mesh.userData.side = sd; pickable.push(mesh);
-      if (isF) front = mesh; else back = mesh;
+function loadProduct(id) {
+  const cfg = PRODUCTS[id];
+  if (models[id]) return Promise.resolve(models[id]);
+  return new Promise((ok, fail) => new GLTFLoader().setMeshoptDecoder(MeshoptDecoder).load(cfg.file, (g) => {
+    g.scene.updateMatrixWorld(true);
+    const parts = [];
+    g.scene.traverse((o) => {
+      if (!o.isMesh) return;
+      const geo = o.geometry.clone();
+      for (const k of Object.keys(geo.attributes)) geo.setAttribute(k, toFloat(geo.attributes[k]));
+      geo.applyMatrix4(o.matrixWorld);
+      const mats = [].concat(o.material).map((x) => x.name || '').join(' ');
+      parts.push({ geo, trim: !!cfg.trim && cfg.trim.test(o.name + ' ' + mats) });
+    });
+    const each = (fn) => { for (const { geo } of parts) { const p = geo.attributes.position; for (let i = 0; i < p.count; i++) fn(p.getX(i), p.getY(i), p.getZ(i)); } };
+    const all = new THREE.Box3(); parts.forEach(({ geo }) => { geo.computeBoundingBox(); all.union(geo.boundingBox); });
+    if (cfg.straighten) { // turn so the line between the sleeves runs left to right
+      const w = all.max.x - all.min.x, mx = (all.max.x + all.min.x) / 2, L = [0, 0, 0], R = [0, 0, 0];
+      each((x, y, z) => { if (x < mx - w * 0.3) { L[0] += x; L[1] += z; L[2]++; } else if (x > mx + w * 0.3) { R[0] += x; R[1] += z; R[2]++; } });
+      const t = new THREE.Matrix4().makeRotationY(Math.atan2(R[1] / R[2] - L[1] / L[2], R[0] / R[2] - L[0] / L[2]));
+      all.makeEmpty(); parts.forEach(({ geo }) => { geo.applyMatrix4(t); geo.computeBoundingBox(); all.union(geo.boundingBox); });
     }
-    shirt.add(mesh);
-  }
-  buildPresets();
-  const p = PRESETS[state.preset]; state.cx = p.cx; state.cy = p.cy; fitWidth(); clampArt();
+    // chest width from a band just above the hem (below where sleeves reach)
+    const H = all.max.y - all.min.y, y0 = all.min.y + H * 0.03, y1 = all.min.y + H * 0.13;
+    let bx0 = Infinity, bx1 = -Infinity, bz0 = Infinity, bz1 = -Infinity;
+    each((x, y, z) => { if (y > y0 && y < y1) { bx0 = Math.min(bx0, x); bx1 = Math.max(bx1, x); bz0 = Math.min(bz0, z); bz1 = Math.max(bz1, z); } });
+    const k = cfg.height ? cfg.height / (all.max.y - all.min.y) : cfg.chest / (bx1 - bx0), ky = cfg.length ? cfg.length / (all.max.y - all.min.y) * 0.98 : k, kz = (k + ky) / 2;
+    const m = new THREE.Matrix4().makeScale(k, ky, kz).multiply(new THREE.Matrix4().makeTranslation(-(bx0 + bx1) / 2, -all.max.y, -(bz0 + bz1) / 2));
+    const group = new THREE.Group(), box = new THREE.Box3();
+    let cf = -Infinity, cb = -Infinity;
+    for (const pt of parts) { pt.geo.applyMatrix4(m); pt.geo.computeBoundingBox(); box.union(pt.geo.boundingBox); }
+    const zMid = 0;
+    for (const { geo, trim } of parts) {
+      if (!geo.attributes.normal) geo.computeVertexNormals();
+      const p = geo.attributes.position, n = geo.attributes.normal;
+      if (!trim) for (let i = 0; i < p.count; i++) if (Math.abs(p.getX(i)) < 0.75) {
+        if (n.getZ(i) > 0.3 && p.getZ(i) > zMid) cf = Math.max(cf, p.getY(i));
+        if (n.getZ(i) < -0.3 && p.getZ(i) < zMid) cb = Math.max(cb, p.getY(i));
+      }
+      group.add(new THREE.Mesh(geo, trim ? trimMat : null));
+    }
+    const mat = printMaterial(zMid);
+    group.children.forEach((c) => { if (!c.material || c.material.type === 'MeshBasicMaterial') c.material = mat; });
+    const collar = { front: Math.round((1 - cf) * 4) / 4, back: cfg.collarBack ?? Math.round((1 - cb) * 4) / 4 };
+    models[id] = { group, zMid, box, collar };
+    group.visible = false; shirt.add(group);
+    ok(models[id]);
+  }, undefined, fail));
+}
+
+function frame() {
+  const md = models[state.product]; if (!md) return;
+  const b = md.box, h = b.max.y - b.min.y, w = b.max.x - b.min.x;
+  shirt.position.y = -(b.max.y + b.min.y) / 2;
+  if (shadow) shadow.position.y = b.min.y + shirt.position.y - 1.5;
+  const fit = Math.max(h, w / camera.aspect) * 0.62 / Math.tan(camera.fov * Math.PI / 360);
+  controls.minDistance = fit * 0.55; controls.maxDistance = fit * 1.7;
+  camera.position.setLength(fit); controls.update();
+}
+
+async function setProduct(id) {
+  const prevSide = PRESETS[state.preset]?.side || 'front';
+  state.product = id;
+  $('loading').hidden = false; $('loading').textContent = `Loading the 3D ${PRODUCTS[id].label.toLowerCase()}…`;
+  updatePanel();
+  let md;
+  try { md = await loadProduct(id); } catch { $('loading').textContent = 'The 3D model could not load. Please refresh the page.'; return; }
+  if (state.product !== id) return;
+  for (const [k, v] of Object.entries(models)) v.group.visible = k === id;
+  Object.assign(COLLAR, md.collar); buildPresets(id);
+  $('credit').innerHTML = PRODUCTS[id].credit || '';
+  $('presets').innerHTML = Object.entries(PRESETS).map(([pid, p]) => `<button type="button" data-p="${pid}">${p.label}</button>`).join('');
+  const keep = PRESETS[state.preset] ? state.preset : Object.keys(PRESETS).find((k) => PRESETS[k].side === prevSide) || Object.keys(PRESETS)[0];
   $('loading').hidden = true;
-  redraw();
-}, undefined, () => { $('loading').textContent = 'The 3D shirt could not load. Please refresh the page.'; });
+  frame();
+  applyPreset(keep, true);
+}
 
 { // soft floor shadow
   const c = document.createElement('canvas'); c.width = c.height = 128; const g = c.getContext('2d');
   const r = g.createRadialGradient(64, 64, 4, 64, 64, 64); r.addColorStop(0, 'rgba(20,30,45,.35)'); r.addColorStop(1, 'rgba(20,30,45,0)');
   g.fillStyle = r; g.fillRect(0, 0, 128, 128);
   const sh = new THREE.Mesh(new THREE.PlaneGeometry(30, 9), new THREE.MeshBasicMaterial({ map: new THREE.CanvasTexture(c), transparent: true, depthWrite: false }));
-  sh.rotation.x = -Math.PI / 2; sh.position.y = -16.5; scene.add(sh);
+  sh.rotation.x = -Math.PI / 2; sh.position.y = -16.5; scene.add(sh); shadow = sh;
 }
 
 // ---------- dragging the artwork ----------
@@ -171,11 +226,12 @@ function hit(e) {
   const r = renderer.domElement.getBoundingClientRect();
   ptr.set(((e.clientX - r.left) / r.width) * 2 - 1, -((e.clientY - r.top) / r.height) * 2 + 1);
   ray.setFromCamera(ptr, camera);
-  if (!front) return null;
-  const h = ray.intersectObjects(pickable)[0];
-  if (!h || !h.uv) return null;
-  const side = h.object.userData.side, u = h.uv.x, v = h.uv.y;
-  return { side, x: (side === 'back' ? -1 : 1) * (u - 0.5) * S, y: (1 - v) * S };
+  const md = models[state.product]; if (!md || !md.group.visible) return null;
+  const h = ray.intersectObject(md.group, true)[0];
+  if (!h || !h.face) return null;
+  const p = shirt.worldToLocal(h.point.clone());
+  const side = h.face.normal.z < 0 && p.z < md.zMid ? 'back' : 'front';
+  return { side, x: p.x, y: 1 - p.y };
 }
 renderer.domElement.addEventListener('pointerdown', (e) => {
   if (!state.art) return;
@@ -215,6 +271,7 @@ function resize() {
   const w = host.clientWidth, h = host.clientHeight;
   renderer.setSize(w, h, false); camera.aspect = w / h;
   camera.fov = w / h < 0.8 ? 40 : 30; camera.updateProjectionMatrix();
+  frame();
 }
 const ro = new ResizeObserver(resize); ro.observe(host);
 
@@ -273,6 +330,7 @@ function updatePanel() {
   const p = PRESETS[state.preset], { w, h } = artSize();
   document.querySelectorAll('#sides button').forEach((b) => b.setAttribute('aria-pressed', b.dataset.side === p.side));
   document.querySelectorAll('#presets button').forEach((b) => { b.hidden = PRESETS[b.dataset.p].side !== p.side; b.setAttribute('aria-pressed', b.dataset.p === state.preset); });
+  document.querySelectorAll('#products button').forEach((b) => b.setAttribute('aria-pressed', b.dataset.prod === state.product));
   document.querySelectorAll('#swatches button').forEach((b) => b.setAttribute('aria-pressed', b.dataset.c === state.color));
   $('colorname').textContent = state.colorName;
   const sz = $('size'); sz.max = Math.min(p.area.w, state.art ? p.area.h * state.art.w / state.art.h : p.area.w).toFixed(2); sz.value = state.width;
@@ -295,7 +353,7 @@ function updatePanel() {
   const top = state.cy - h / 2 - COLLAR[p.side];
   const off = Math.abs(state.cx) < 0.13 ? 'centered' : `${fmt(Math.abs(state.cx))} ${(state.cx > 0) === (p.side === 'front') ? "toward the wearer's left" : "toward the wearer's right"}`;
   const rows = [
-    ['Shirt', state.colorName + ' tee'], ['Placement', `${p.side === 'front' ? 'Front' : 'Back'}, ${p.label.toLowerCase()}`],
+    ['Garment', `${state.colorName} ${PRODUCTS[state.product].label.toLowerCase()}`], ['Placement', `${p.side === 'front' ? 'Front' : 'Back'}, ${p.label.toLowerCase()}`],
     ['Print size', `${fmt(w)} × ${fmt(h)}`], ['From collar', `${fmt(Math.max(0, top))} below`], ['Horizontal', off],
     ['Rotation', state.rot ? state.rot + '°' : 'None'], ['Artwork', a.name],
   ];
@@ -307,9 +365,10 @@ function toast(m) { const t = $('toast'); t.textContent = m; t.classList.add('on
 
 $('swatches').innerHTML = COLORS.map(([n, c]) => `<button type="button" data-c="${c}" data-n="${n}" title="${n}" aria-label="${n}" style="--c:${c}"></button>`).join('');
 $('swatches').addEventListener('click', (e) => { const b = e.target.closest('button'); if (!b) return; state.color = b.dataset.c; state.colorName = b.dataset.n; redraw(); });
-$('presets').innerHTML = Object.entries(PRESETS).map(([id, p]) => `<button type="button" data-p="${id}">${p.label}</button>`).join('');
+$('products').innerHTML = Object.entries(PRODUCTS).map(([id, p]) => `<button type="button" data-prod="${id}">${p.label}</button>`).join('');
+$('products').addEventListener('click', (e) => { const b = e.target.closest('button'); if (b && b.dataset.prod !== state.product) setProduct(b.dataset.prod); });
 $('presets').addEventListener('click', (e) => { const b = e.target.closest('button'); if (b) applyPreset(b.dataset.p); });
-$('sides').addEventListener('click', (e) => { const b = e.target.closest('button'); if (!b) return; applyPreset(b.dataset.side === 'front' ? 'full-front' : 'full-back'); });
+$('sides').addEventListener('click', (e) => { const b = e.target.closest('button'); if (!b) return; const id = Object.keys(PRESETS).find((k) => PRESETS[k].side === b.dataset.side); if (id) applyPreset(id); });
 $('view').addEventListener('click', (e) => { const b = e.target.closest('button'); if (b) faceSide(b.dataset.v); });
 $('size').addEventListener('input', (e) => { state.width = +e.target.value; clampArt(); redraw(); });
 $('rot').addEventListener('input', (e) => { state.rot = +e.target.value; redraw(); });
@@ -333,4 +392,5 @@ addEventListener('keydown', (e) => {
 });
 
 redraw();
+setProduct('tee');
 loadArt('sample-art.svg', 'Sample: Kornfield badge (vector)', true);
