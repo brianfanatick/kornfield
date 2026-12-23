@@ -25,6 +25,8 @@ main{display:grid;grid-template-columns:minmax(0,1fr) 380px;min-height:calc(100v
 #view button:hover{background:var(--soft)}
 .hint{position:absolute;top:14px;left:16px;right:16px;font-size:14px;color:var(--mute);pointer-events:none}
 #empty{position:absolute;inset:auto 0 80px;text-align:center;color:var(--mute)}
+#loading{position:absolute;inset:45% 0 auto;text-align:center;color:var(--mute);font-weight:600}
+.credit{font-size:12px;color:var(--mute);margin:0}.credit a{color:var(--blue2)}
 aside{border-left:1px solid var(--line);padding:18px 20px 28px;overflow:auto;max-height:calc(100vh - 61px);display:grid;gap:22px;align-content:start}
 h2{font-size:15px;margin:0 0 8px;color:var(--navy);display:flex;justify-content:space-between;align-items:baseline;gap:8px}
 h2 small{font-weight:400;color:var(--mute);font-size:13px}
@@ -74,6 +76,7 @@ dt{color:var(--mute)}dd{margin:0;font-weight:600;overflow-wrap:anywhere}
  <section id="stage" aria-label="3D shirt preview">
   <p class="hint">Drag your design to move it. Drag the background to turn the shirt.</p>
   <p id="empty">Upload artwork to see it on the shirt.</p>
+  <p id="loading">Loading the 3D shirt…</p>
   <div id="view"><button type="button" data-v="front">Front</button><button type="button" data-v="back">Back</button></div>
  </section>
  <aside>
@@ -111,9 +114,10 @@ dt{color:var(--mute)}dd{margin:0;font-weight:600;overflow-wrap:anywhere}
   <div class="card">
    <h2>Your placement</h2>
    <div id="summary"></div>
-   <p class="note">Sizes are for an adult large tee.</p>
+   <p class="note">Sizes are for an adult tee with a 20″ chest.</p>
    <button type="button" class="btn gold" id="quote" style="margin-top:12px">Add to quote</button>
   </div>
+ <p class="credit">3D shirt: <a href="https://sketchfab.com/3d-models/t-shirt-c1a3e5eb9b5445f4b7d4be82f1127eba">"T Shirt"</a> by <a href="https://sketchfab.com/funlab117">funlab117</a>, licensed <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a>, resized.</p>
  </aside>
 </main>
 <div id="toast" role="status" aria-live="polite"></div>

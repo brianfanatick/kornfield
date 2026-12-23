@@ -1,5 +1,7 @@
 import * as THREE from 'three';
 import { OrbitControls } from 'three/examples/jsm/controls/OrbitControls.js';
+import { GLTFLoader } from 'three/examples/jsm/loaders/GLTFLoader.js';
+import { MeshoptDecoder } from 'three/examples/jsm/libs/meshopt_decoder.module.js';
 
 // Units: inches. Texture square covers S x S inches; x from shirt centre, y down from the top.
 const S = 36, TEX = 2048, PPI = TEX / S, GRID = 240;
@@ -9,86 +11,28 @@ const COLORS = [
   ['White', '#f4f4f1'], ['Black', '#1c1e21'], ['Navy', '#1f2b4d'], ['Royal blue', '#2353a8'],
   ['Red', '#b52330'], ['Heather gray', '#a9abae'], ['Forest green', '#25472f'], ['Gold', '#dba62a'],
 ];
-const PRESETS = {
-  'full-front': { side: 'front', label: 'Full front', area: { x: -6, y: 4.5, w: 12, h: 14 }, width: 10, cx: 0, cy: 10.5 },
-  'center-chest': { side: 'front', label: 'Center chest', area: { x: -5.5, y: 4.5, w: 11, h: 6 }, width: 8, cx: 0, cy: 7.25 },
-  'left-chest': { side: 'front', label: 'Left chest', area: { x: 2.25, y: 4.5, w: 4.5, h: 4.5 }, width: 3.5, cx: 4.5, cy: 6.75 },
-  'full-back': { side: 'back', label: 'Full back', area: { x: -6, y: 3.5, w: 12, h: 15 }, width: 11, cx: 0, cy: 10.5 },
-  'upper-back': { side: 'back', label: 'Upper back', area: { x: -5, y: 2.5, w: 10, h: 3.5 }, width: 7, cx: 0, cy: 4.25 },
+// print areas, measured down from the bottom of the collar (dy) — turned into absolute inches once the model loads
+const PRESET_DEFS = {
+  'full-front': { side: 'front', label: 'Full front', area: { x: -6, dy: 3, w: 12, h: 14 }, width: 10, cx: 0, cdy: 8 },
+  'center-chest': { side: 'front', label: 'Center chest', area: { x: -5.5, dy: 3, w: 11, h: 6 }, width: 8, cx: 0, cdy: 5.75 },
+  'left-chest': { side: 'front', label: 'Left chest', area: { x: 2.5, dy: 2.5, w: 4.5, h: 4.5 }, width: 3.5, cx: 4.75, cdy: 4.75 },
+  'full-back': { side: 'back', label: 'Full back', area: { x: -6, dy: 3, w: 12, h: 15 }, width: 11, cx: 0, cdy: 9 },
+  'upper-back': { side: 'back', label: 'Upper back', area: { x: -5, dy: 1.25, w: 10, h: 3.5 }, width: 7, cx: 0, cdy: 3 },
 };
-const COLLAR = { front: 3.1, back: 1.6 };
+const PRESETS = {};
+const COLLAR = { front: 4, back: 1.5 };
+function buildPresets() {
+  for (const [id, d] of Object.entries(PRESET_DEFS)) {
+    const c = COLLAR[d.side];
+    PRESETS[id] = { ...d, area: { x: d.area.x, y: c + d.area.dy, w: d.area.w, h: d.area.h }, cy: c + d.cdy };
+  }
+}
+buildPresets();
 
 const state = {
   color: COLORS[0][1], colorName: COLORS[0][0], preset: 'full-front',
-  art: null, cx: 0, cy: 10.5, width: 10, rot: 0, guides: true,
+  art: null, cx: 0, cy: PRESETS['full-front'].cy, width: 10, rot: 0, guides: true,
 };
-
-// ---------- shirt outline ----------
-function outline(ctx, back) {
-  const neckCtrl = back ? 2.2 : 5.2;
-  ctx.beginPath();
-  ctx.moveTo(-3.3, 1.0);
-  ctx.lineTo(-8.6, 2.3);
-  ctx.quadraticCurveTo(-12.6, 4.6, -15.3, 8.7);
-  ctx.lineTo(-12.3, 11.7);
-  ctx.quadraticCurveTo(-11, 10.2, -9.9, 9.6);
-  ctx.quadraticCurveTo(-9.6, 20, -10.1, 30);
-  ctx.quadraticCurveTo(0, 30.5, 10.1, 30);
-  ctx.quadraticCurveTo(9.6, 20, 9.9, 9.6);
-  ctx.quadraticCurveTo(11, 10.2, 12.3, 11.7);
-  ctx.lineTo(15.3, 8.7);
-  ctx.quadraticCurveTo(12.6, 4.6, 8.6, 2.3);
-  ctx.lineTo(3.3, 1.0);
-  ctx.quadraticCurveTo(0, neckCtrl, -3.3, 1.0);
-  ctx.closePath();
-}
-
-// distance (inches) from each inside point to the outline, on a coarse grid
-function distanceField(back) {
-  const N = 216, k = N / S, c = document.createElement('canvas');
-  c.width = c.height = N;
-  const x = c.getContext('2d');
-  x.setTransform(k, 0, 0, k, N / 2, 0);
-  outline(x, back); x.fill();
-  const px = x.getImageData(0, 0, N, N).data, INF = 1e9, d = new Float32Array(N * N);
-  for (let i = 0; i < N * N; i++) d[i] = px[i * 4 + 3] > 127 ? INF : 0;
-  const a = 1, b = Math.SQRT2;
-  for (let y = 0; y < N; y++) for (let X = 0; X < N; X++) {
-    const i = y * N + X; if (!d[i]) continue;
-    let v = d[i];
-    if (X > 0) v = Math.min(v, d[i - 1] + a);
-    if (y > 0) { v = Math.min(v, d[i - N] + a); if (X > 0) v = Math.min(v, d[i - N - 1] + b); if (X < N - 1) v = Math.min(v, d[i - N + 1] + b); }
-    d[i] = v;
-  }
-  for (let y = N - 1; y >= 0; y--) for (let X = N - 1; X >= 0; X--) {
-    const i = y * N + X; if (!d[i]) continue;
-    let v = d[i];
-    if (X < N - 1) v = Math.min(v, d[i + 1] + a);
-    if (y < N - 1) { v = Math.min(v, d[i + N] + a); if (X < N - 1) v = Math.min(v, d[i + N + 1] + b); if (X > 0) v = Math.min(v, d[i + N - 1] + b); }
-    d[i] = v;
-  }
-  return (xi, yi) => { // inches -> distance in inches, bilinear
-    const gx = Math.min(N - 1.001, Math.max(0, (xi + S / 2) * k - 0.5)), gy = Math.min(N - 1.001, Math.max(0, yi * k - 0.5));
-    const x0 = gx | 0, y0 = gy | 0, fx = gx - x0, fy = gy - y0, i = y0 * N + x0;
-    const v = d[i] * (1 - fx) * (1 - fy) + d[i + 1] * fx * (1 - fy) + d[i + N] * (1 - fx) * fy + d[i + N + 1] * fx * fy;
-    return v / k;
-  };
-}
-
-function shirtGeometry(back) {
-  const g = new THREE.PlaneGeometry(S, S, GRID, GRID), p = g.attributes.position, dist = distanceField(back);
-  const D = 2.7, R = 3.6;
-  for (let i = 0; i < p.count; i++) {
-    const xi = p.getX(i), yi = S / 2 - p.getY(i);
-    const t = Math.min(dist(back ? -xi : xi, yi) / R, 1);
-    let z = D * Math.sqrt(Math.max(0, 1 - (1 - t) ** 2));
-    z += t * (0.5 - 0.004 * xi * xi); // gentle chest curve
-    p.setZ(i, back ? -z : z);
-  }
-  if (back) { const ix = g.index.array; for (let i = 0; i < ix.length; i += 3) { const t = ix[i]; ix[i] = ix[i + 1]; ix[i + 1] = t; } }
-  g.computeVertexNormals();
-  return g;
-}
 
 // ---------- textures ----------
 function makeTex() {
@@ -113,21 +57,9 @@ function drawSide(side) {
   const { x, t } = tex[side], back = side === 'back';
   x.setTransform(1, 0, 0, 1, 0, 0); x.clearRect(0, 0, TEX, TEX);
   // mirror the back so it reads correctly when seen from behind
+  x.fillStyle = state.color; x.fillRect(0, 0, TEX, TEX);
   x.setTransform(back ? -PPI : PPI, 0, 0, PPI, TEX / 2, 0);
-  outline(x, back); x.fillStyle = state.color; x.fill();
-  x.save(); outline(x, back); x.clip();
-  // seams and collar rib
-  const dark = shade(state.color, light(state.color) ? -0.12 : 0.1);
-  x.strokeStyle = dark; x.lineWidth = 0.7;
-  x.beginPath(); x.moveTo(3.3, 1.0); x.quadraticCurveTo(0, back ? 2.2 : 5.2, -3.3, 1.0); x.stroke();
-  x.lineWidth = 0.05; x.setLineDash([0.18, 0.12]);
-  x.beginPath(); x.moveTo(3.95, 1.0); x.quadraticCurveTo(0, back ? 3.1 : 6.4, -3.95, 1.0); x.stroke();
-  x.beginPath(); x.moveTo(-10.1, 29.1); x.quadraticCurveTo(0, 29.6, 10.1, 29.1); x.stroke();
-  x.beginPath(); x.moveTo(-14.5, 8.0); x.lineTo(-11.6, 11.0); x.moveTo(14.5, 8.0); x.lineTo(11.6, 11.0); x.stroke();
-  x.setLineDash([]);
-  x.lineWidth = 0.06; x.strokeStyle = shade(state.color, light(state.color) ? -0.07 : 0.06);
-  x.beginPath(); x.moveTo(-8.6, 2.3); x.quadraticCurveTo(-9.6, 6, -9.9, 9.6); x.moveTo(8.6, 2.3); x.quadraticCurveTo(9.6, 6, 9.9, 9.6); x.stroke();
-
+  x.save();
   const p = PRESETS[state.preset];
   if (state.art && p.side === side) {
     const { w, h } = artSize();
@@ -144,7 +76,11 @@ function drawSide(side) {
   x.restore();
   t.needsUpdate = true;
 }
-function redraw() { drawSide('front'); drawSide('back'); updatePanel(); }
+function redraw() {
+  drawSide('front'); drawSide('back');
+  plain.color.set(state.color); rib.color.set(state.color).multiplyScalar(light(state.color) ? 0.9 : 1.15);
+  updatePanel();
+}
 
 // ---------- scene ----------
 const host = $('stage');
@@ -160,11 +96,65 @@ scene.add(new THREE.HemisphereLight(0xffffff, 0x9aa3ad, 1.7));
 const key = new THREE.DirectionalLight(0xffffff, 1.9); key.position.set(30, 45, 70); scene.add(key);
 const rim = new THREE.DirectionalLight(0xffffff, 1.1); rim.position.set(-40, 20, -70); scene.add(rim);
 
-const shirt = new THREE.Group(); shirt.position.y = 2.5; scene.add(shirt);
-const mat = (side) => new THREE.MeshStandardMaterial({ map: tex[side].t, alphaTest: 0.5, side: THREE.DoubleSide, roughness: 0.92, metalness: 0 });
-const front = new THREE.Mesh(shirtGeometry(false), mat('front')); front.userData.side = 'front';
-const back = new THREE.Mesh(shirtGeometry(true), mat('back')); back.userData.side = 'back';
-shirt.add(front, back);
+const shirt = new THREE.Group(); shirt.position.y = 15.3; scene.add(shirt);
+const mat = (side) => new THREE.MeshStandardMaterial({ map: tex[side].t, side: THREE.DoubleSide, roughness: 0.92, metalness: 0 });
+const plain = new THREE.MeshStandardMaterial({ color: state.color, side: THREE.DoubleSide, roughness: 0.95 });
+const rib = new THREE.MeshStandardMaterial({ color: state.color, side: THREE.DoubleSide, roughness: 1 });
+let front = null, back = null; const pickable = [];
+
+// "T Shirt" by funlab117 (Sketchfab), CC BY 4.0. Scaled to an adult tee: 20" chest, about 30.5" long.
+const CHEST = 20, LENGTH = 30.5;
+const toFloat = (a) => { const f = new Float32Array(a.count * a.itemSize); for (let i = 0; i < a.count; i++) for (let k = 0; k < a.itemSize; k++) f[i * a.itemSize + k] = a.getComponent(i, k); return new THREE.BufferAttribute(f, a.itemSize); };
+new GLTFLoader().setMeshoptDecoder(MeshoptDecoder).load('tshirt.glb', (g) => {
+  g.scene.updateMatrixWorld(true);
+  const parts = [];
+  g.scene.traverse((o) => {
+    if (!o.isMesh) return;
+    const geo = o.geometry.clone();
+    for (const k of Object.keys(geo.attributes)) geo.setAttribute(k, toFloat(geo.attributes[k]));
+    geo.applyMatrix4(o.matrixWorld);
+    geo.computeBoundingBox();
+    parts.push(geo);
+  });
+  const all = new THREE.Box3(); parts.forEach((p) => all.union(p.boundingBox));
+  const size = (b) => b.getSize(new THREE.Vector3()), mid = (b) => b.getCenter(new THREE.Vector3());
+  const ribs = parts.filter((p) => size(p.boundingBox).y < (all.max.y - all.min.y) * 0.15);
+  const sleeves = parts.filter((p) => !ribs.includes(p) && Math.abs(mid(p.boundingBox).x) > (all.max.x - all.min.x) * 0.25);
+  // the model is posed at an angle: turn it so the line between the sleeves runs left to right
+  const [sa, sb] = sleeves.map((p) => mid(p.boundingBox)).sort((u, v) => u.x - v.x);
+  const turnY = new THREE.Matrix4().makeRotationY(Math.atan2(sb.z - sa.z, sb.x - sa.x));
+  all.makeEmpty();
+  for (const p of parts) { p.applyMatrix4(turnY); p.computeBoundingBox(); all.union(p.boundingBox); }
+  const body = parts.filter((p) => !ribs.includes(p) && !sleeves.includes(p));
+  const fr = body.filter((p) => mid(p.boundingBox).z > mid(all).z), bk = body.filter((p) => !fr.includes(p));
+  const bodyBox = new THREE.Box3(); body.forEach((p) => bodyBox.union(p.boundingBox));
+  const top = all.max.y, kx = CHEST / (bodyBox.max.x - bodyBox.min.x), ky = LENGTH / (top - bodyBox.min.y), kz = (kx + ky) / 2;
+  const m = new THREE.Matrix4().makeScale(kx, ky, kz).multiply(new THREE.Matrix4().makeTranslation(-mid(bodyBox).x, -top, -mid(bodyBox).z));
+  delete COLLAR.front; delete COLLAR.back;
+  for (const p of parts) {
+    p.applyMatrix4(m);
+    const isF = fr.includes(p), isB = bk.includes(p), mesh = new THREE.Mesh(p, isF ? mat('front') : isB ? mat('back') : ribs.includes(p) ? rib : plain);
+    if (isF || isB) { // flat projection from the front, in inches: 1" at the neck top
+      const pos = p.attributes.position, uv = new Float32Array(pos.count * 2);
+      let collar = -Infinity;
+      for (let i = 0; i < pos.count; i++) {
+        const x = pos.getX(i), y = pos.getY(i);
+        uv[i * 2] = 0.5 + x / S; uv[i * 2 + 1] = 1 - (1 - y) / S;
+        if (Math.abs(x) < 0.6) collar = Math.max(collar, y);
+      }
+      p.setAttribute('uv', new THREE.BufferAttribute(uv, 2));
+      const sd = isF ? 'front' : 'back';
+      COLLAR[sd] = Math.min(COLLAR[sd] ?? 99, Math.round((1 - collar) * 4) / 4);
+      mesh.userData.side = sd; pickable.push(mesh);
+      if (isF) front = mesh; else back = mesh;
+    }
+    shirt.add(mesh);
+  }
+  buildPresets();
+  const p = PRESETS[state.preset]; state.cx = p.cx; state.cy = p.cy; fitWidth(); clampArt();
+  $('loading').hidden = true;
+  redraw();
+}, undefined, () => { $('loading').textContent = 'The 3D shirt could not load. Please refresh the page.'; });
 
 { // soft floor shadow
   const c = document.createElement('canvas'); c.width = c.height = 128; const g = c.getContext('2d');
@@ -181,7 +171,8 @@ function hit(e) {
   const r = renderer.domElement.getBoundingClientRect();
   ptr.set(((e.clientX - r.left) / r.width) * 2 - 1, -((e.clientY - r.top) / r.height) * 2 + 1);
   ray.setFromCamera(ptr, camera);
-  const h = ray.intersectObjects([front, back])[0];
+  if (!front) return null;
+  const h = ray.intersectObjects(pickable)[0];
   if (!h || !h.uv) return null;
   const side = h.object.userData.side, u = h.uv.x, v = h.uv.y;
   return { side, x: (side === 'back' ? -1 : 1) * (u - 0.5) * S, y: (1 - v) * S };
