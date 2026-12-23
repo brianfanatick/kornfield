@@ -1,0 +1,578 @@
+[
+ {
+  "id": 517,
+  "parent": 514,
+  "name": "A-Frame Signs",
+  "slug": "a-frame-signs",
+  "description": "",
+  "count": 1,
+  "image": null
+ },
+ {
+  "id": 419,
+  "parent": 356,
+  "name": "Acrylic",
+  "slug": "acrylic",
+  "description": "",
+  "count": 303,
+  "image": null
+ },
+ {
+  "id": 516,
+  "parent": 514,
+  "name": "Acrylic Signs",
+  "slug": "acrylic-signs",
+  "description": "",
+  "count": 1,
+  "image": null
+ },
+ {
+  "id": 518,
+  "parent": 514,
+  "name": "Aluminum Signs",
+  "slug": "aluminum-signs",
+  "description": "",
+  "count": 1,
+  "image": null
+ },
+ {
+  "id": 479,
+  "parent": 356,
+  "name": "Art Glass Sculptures",
+  "slug": "art-glass-sculptures",
+  "description": "",
+  "count": 26,
+  "image": null
+ },
+ {
+  "id": 356,
+  "parent": 0,
+  "name": "Awards",
+  "slug": "awards",
+  "description": "",
+  "count": 622,
+  "image": "https://kornfieldonline.com/wp-content/uploads/2024/04/RMS6GM-7958d965.jpg"
+ },
+ {
+  "id": 519,
+  "parent": 514,
+  "name": "Backdrops",
+  "slug": "backdrops",
+  "description": "",
+  "count": 1,
+  "image": null
+ },
+ {
+  "id": 249,
+  "parent": 0,
+  "name": "Banners",
+  "slug": "banners",
+  "description": "",
+  "count": 1,
+  "image": "https://kornfieldonline.com/wp-content/uploads/2020/05/banner_1_c.jpg"
+ },
+ {
+  "id": 250,
+  "parent": 0,
+  "name": "Brochures",
+  "slug": "brochures",
+  "description": "",
+  "count": 1,
+  "image": "https://kornfieldonline.com/wp-content/uploads/2020/05/brochures_1_c.jpg"
+ },
+ {
+  "id": 251,
+  "parent": 0,
+  "name": "Bumper Stickers",
+  "slug": "bumper-stickers",
+  "description": "",
+  "count": 1,
+  "image": "https://kornfieldonline.com/wp-content/uploads/2020/05/stickers_7_c.jpg"
+ },
+ {
+  "id": 252,
+  "parent": 0,
+  "name": "Business Cards",
+  "slug": "business-cards",
+  "description": "",
+  "count": 2,
+  "image": "https://kornfieldonline.com/wp-content/uploads/2020/05/business_1_c.jpg"
+ },
+ {
+  "id": 531,
+  "parent": 514,
+  "name": "Car & Truck Magnets",
+  "slug": "car-truck-magnets",
+  "description": "",
+  "count": 1,
+  "image": null
+ },
+ {
+  "id": 253,
+  "parent": 0,
+  "name": "Carbonless Forms",
+  "slug": "carbonless-forms",
+  "description": "",
+  "count": 1,
+  "image": "https://kornfieldonline.com/wp-content/uploads/2020/05/forms_1.jpg"
+ },
+ {
+  "id": 521,
+  "parent": 514,
+  "name": "Clear Window Clings",
+  "slug": "clear-window-clings",
+  "description": "",
+  "count": 1,
+  "image": null
+ },
+ {
+  "id": 522,
+  "parent": 514,
+  "name": "Clear Window Decals",
+  "slug": "clear-window-decals",
+  "description": "",
+  "count": 1,
+  "image": null
+ },
+ {
+  "id": 457,
+  "parent": 356,
+  "name": "Clocks",
+  "slug": "clocks",
+  "description": "",
+  "count": 21,
+  "image": null
+ },
+ {
+  "id": 397,
+  "parent": 356,
+  "name": "Crystal",
+  "slug": "crystal",
+  "description": "",
+  "count": 129,
+  "image": null
+ },
+ {
+  "id": 480,
+  "parent": 356,
+  "name": "Cup Awards",
+  "slug": "cup-awards",
+  "description": "",
+  "count": 6,
+  "image": null
+ },
+ {
+  "id": 355,
+  "parent": 0,
+  "name": "Custom Design",
+  "slug": "custom-design",
+  "description": "",
+  "count": 1,
+  "image": "https://kornfieldonline.com/wp-content/uploads/2024/04/hoodieFront-1.png"
+ },
+ {
+  "id": 526,
+  "parent": 514,
+  "name": "Custom Flags",
+  "slug": "custom-flags",
+  "description": "",
+  "count": 1,
+  "image": null
+ },
+ {
+  "id": 254,
+  "parent": 0,
+  "name": "Door Hangers",
+  "slug": "door-hangers",
+  "description": "",
+  "count": 1,
+  "image": "https://kornfieldonline.com/wp-content/uploads/2020/05/Door-Hanger-2-2.jpg"
+ },
+ {
+  "id": 255,
+  "parent": 0,
+  "name": "Envelopes",
+  "slug": "envelopes",
+  "description": "",
+  "count": 1,
+  "image": "https://kornfieldonline.com/wp-content/uploads/2020/05/envelopes_2_c.jpg"
+ },
+ {
+  "id": 523,
+  "parent": 514,
+  "name": "Fabric Banners",
+  "slug": "fabric-banners",
+  "description": "",
+  "count": 1,
+  "image": null
+ },
+ {
+  "id": 524,
+  "parent": 514,
+  "name": "Falconboard Signs",
+  "slug": "falconboard-signs",
+  "description": "",
+  "count": 1,
+  "image": null
+ },
+ {
+  "id": 525,
+  "parent": 514,
+  "name": "Feather Flag Banners",
+  "slug": "feather-flag-banners",
+  "description": "",
+  "count": 1,
+  "image": null
+ },
+ {
+  "id": 530,
+  "parent": 514,
+  "name": "Floor Decals",
+  "slug": "floor-decals",
+  "description": "",
+  "count": 1,
+  "image": null
+ },
+ {
+  "id": 256,
+  "parent": 0,
+  "name": "Flyers",
+  "slug": "flyers",
+  "description": "",
+  "count": 1,
+  "image": "https://kornfieldonline.com/wp-content/uploads/2020/05/flyers_1_c.jpg"
+ },
+ {
+  "id": 527,
+  "parent": 514,
+  "name": "Foam Board Signs",
+  "slug": "foam-board-signs",
+  "description": "",
+  "count": 1,
+  "image": null
+ },
+ {
+  "id": 528,
+  "parent": 514,
+  "name": "Gatorboard Signs",
+  "slug": "gatorboard-signs",
+  "description": "",
+  "count": 1,
+  "image": null
+ },
+ {
+  "id": 465,
+  "parent": 356,
+  "name": "Gavels/Eagle Sculptures",
+  "slug": "gavels-eagle-sculptures",
+  "description": "",
+  "count": 4,
+  "image": null
+ },
+ {
+  "id": 464,
+  "parent": 356,
+  "name": "Gavels/Gavel Sets",
+  "slug": "gavels-gavel-sets",
+  "description": "",
+  "count": 2,
+  "image": null
+ },
+ {
+  "id": 529,
+  "parent": 514,
+  "name": "Giant Check",
+  "slug": "giant-check",
+  "description": "",
+  "count": 1,
+  "image": null
+ },
+ {
+  "id": 357,
+  "parent": 356,
+  "name": "Glass",
+  "slug": "glass",
+  "description": "",
+  "count": 112,
+  "image": null
+ },
+ {
+  "id": 257,
+  "parent": 0,
+  "name": "Labels",
+  "slug": "labels",
+  "description": "",
+  "count": 1,
+  "image": "https://kornfieldonline.com/wp-content/uploads/2020/05/packaging_labels_9_c.jpg"
+ },
+ {
+  "id": 493,
+  "parent": 490,
+  "name": "Leatherette Plaques",
+  "slug": "leatherette-plaques",
+  "description": "",
+  "count": 24,
+  "image": null
+ },
+ {
+  "id": 258,
+  "parent": 0,
+  "name": "Letterhead",
+  "slug": "letterhead",
+  "description": "",
+  "count": 1,
+  "image": "https://kornfieldonline.com/wp-content/uploads/2020/05/2-Letterheads-01-2.jpg"
+ },
+ {
+  "id": 259,
+  "parent": 0,
+  "name": "Magnets",
+  "slug": "magnets",
+  "description": "",
+  "count": 1,
+  "image": "https://kornfieldonline.com/wp-content/uploads/2020/05/buttons_1_c.jpg"
+ },
+ {
+  "id": 260,
+  "parent": 0,
+  "name": "Menus",
+  "slug": "menus",
+  "description": "",
+  "count": 1,
+  "image": "https://kornfieldonline.com/wp-content/uploads/2020/06/Printed-materials-01.jpg"
+ },
+ {
+  "id": 532,
+  "parent": 514,
+  "name": "Mesh Banners",
+  "slug": "mesh-banners",
+  "description": "",
+  "count": 1,
+  "image": null
+ },
+ {
+  "id": 533,
+  "parent": 514,
+  "name": "Metal Prints",
+  "slug": "metal-prints",
+  "description": "",
+  "count": 1,
+  "image": null
+ },
+ {
+  "id": 534,
+  "parent": 514,
+  "name": "Opaque Window Clings",
+  "slug": "opaque-window-clings",
+  "description": "",
+  "count": 1,
+  "image": null
+ },
+ {
+  "id": 548,
+  "parent": 514,
+  "name": "Perforated Vehicle Decals",
+  "slug": "perforated-vehicle-decals",
+  "description": "",
+  "count": 1,
+  "image": null
+ },
+ {
+  "id": 492,
+  "parent": 490,
+  "name": "Perpetual Plaques",
+  "slug": "perpetual-plaques",
+  "description": "",
+  "count": 23,
+  "image": null
+ },
+ {
+  "id": 490,
+  "parent": 0,
+  "name": "Plaques",
+  "slug": "plaques",
+  "description": "",
+  "count": 136,
+  "image": null
+ },
+ {
+  "id": 262,
+  "parent": 0,
+  "name": "Pocket Folders",
+  "slug": "pocket-folders",
+  "description": "",
+  "count": 1,
+  "image": "https://kornfieldonline.com/wp-content/uploads/2020/05/presentation_folder_3_c.jpg"
+ },
+ {
+  "id": 536,
+  "parent": 514,
+  "name": "Pop Up Displays",
+  "slug": "pop-up-displays",
+  "description": "",
+  "count": 1,
+  "image": null
+ },
+ {
+  "id": 263,
+  "parent": 0,
+  "name": "Postcards",
+  "slug": "postcards",
+  "description": "",
+  "count": 1,
+  "image": "https://kornfieldonline.com/wp-content/uploads/2020/06/Printed-materials-02.jpg"
+ },
+ {
+  "id": 264,
+  "parent": 0,
+  "name": "Posters",
+  "slug": "posters",
+  "description": "",
+  "count": 1,
+  "image": "https://kornfieldonline.com/wp-content/uploads/2020/05/posters_4_c.jpg"
+ },
+ {
+  "id": 537,
+  "parent": 514,
+  "name": "Promotional Magnets",
+  "slug": "promotional-magnets",
+  "description": "",
+  "count": 1,
+  "image": null
+ },
+ {
+  "id": 539,
+  "parent": 514,
+  "name": "Rack Cards",
+  "slug": "rack-cards",
+  "description": "",
+  "count": 1,
+  "image": null
+ },
+ {
+  "id": 265,
+  "parent": 0,
+  "name": "Rackcards",
+  "slug": "rackcards",
+  "description": "",
+  "count": 1,
+  "image": "https://kornfieldonline.com/wp-content/uploads/2020/05/flyers_4_c.jpg"
+ },
+ {
+  "id": 540,
+  "parent": 514,
+  "name": "Retractable Banner (Deluxe)",
+  "slug": "retractable-banner-deluxe",
+  "description": "",
+  "count": 1,
+  "image": null
+ },
+ {
+  "id": 541,
+  "parent": 514,
+  "name": "Retractable Banner (Premium)",
+  "slug": "retractable-banner-premium",
+  "description": "",
+  "count": 1,
+  "image": null
+ },
+ {
+  "id": 542,
+  "parent": 514,
+  "name": "Retractable Banner (Standard)",
+  "slug": "retractable-banner-standard",
+  "description": "",
+  "count": 1,
+  "image": null
+ },
+ {
+  "id": 514,
+  "parent": 0,
+  "name": "Signs",
+  "slug": "signs",
+  "description": "",
+  "count": 27,
+  "image": null
+ },
+ {
+  "id": 467,
+  "parent": 356,
+  "name": "Star Sculptures",
+  "slug": "star-sculptures",
+  "description": "",
+  "count": 19,
+  "image": null
+ },
+ {
+  "id": 543,
+  "parent": 514,
+  "name": "Step & Repeat Banner",
+  "slug": "step-repeat-banner",
+  "description": "",
+  "count": 1,
+  "image": null
+ },
+ {
+  "id": 552,
+  "parent": 0,
+  "name": "Store DTF Transfers",
+  "slug": "store-dtf-transfers",
+  "description": "",
+  "count": 6,
+  "image": null
+ },
+ {
+  "id": 544,
+  "parent": 514,
+  "name": "Table Covers",
+  "slug": "table-covers",
+  "description": "",
+  "count": 1,
+  "image": null
+ },
+ {
+  "id": 15,
+  "parent": 0,
+  "name": "Uncategorized",
+  "slug": "uncategorized",
+  "description": "",
+  "count": 1,
+  "image": null
+ },
+ {
+  "id": 515,
+  "parent": 514,
+  "name": "Vinyl Banners",
+  "slug": "vinyl-banners",
+  "description": "",
+  "count": 1,
+  "image": null
+ },
+ {
+  "id": 491,
+  "parent": 490,
+  "name": "Wood Plaques",
+  "slug": "wood-plaques",
+  "description": "",
+  "count": 89,
+  "image": null
+ },
+ {
+  "id": 547,
+  "parent": 514,
+  "name": "Yard Signs",
+  "slug": "yard-signs-signs",
+  "description": "",
+  "count": 1,
+  "image": null
+ },
+ {
+  "id": 266,
+  "parent": 0,
+  "name": "Yard Signs",
+  "slug": "yard-signs",
+  "description": "",
+  "count": 1,
+  "image": "https://kornfieldonline.com/wp-content/uploads/2020/05/lawn_signs_2.jpg"
+ }
+]
