@@ -8,11 +8,14 @@ function navFor(u: SessionUser): NavItem[] {
   if (isStaff(u.role)) {
     const items: NavItem[] = [{ href: "/admin", label: "Dashboard" }];
     // Next screens land here as they are built: Jobs, Production board, Calendar...
-    if (can(u.role, "customers.view")) items.push({ href: "/admin", label: "Customers (next)" });
+    if (can(u.role, "customers.view")) items.push({ href: "/admin/stores", label: "Client stores" });
     return items;
   }
   if (u.role === "vendor") return [{ href: "/vendor", label: "Purchase orders" }];
-  return [{ href: "/account", label: "My orders" }];
+  const items: NavItem[] = [{ href: "/account", label: "My orders" }];
+  if (u.store) items.push({ href: `/store/${u.store.slug}`, label: `${u.store.name} store` });
+  items.push({ href: "/account/profile", label: "Profile" }, { href: "/shop", label: "Shop" });
+  return items;
 }
 
 export function AppShell({ user, children }: { user: SessionUser; children: React.ReactNode }) {

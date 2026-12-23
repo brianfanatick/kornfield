@@ -7,7 +7,11 @@
     "build": "next build",
     "start": "next start",
     "typecheck": "tsc --noEmit",
-    "import:woo": "node scripts/import-woocommerce.mjs"
+    "import:woo": "node scripts/import-woocommerce.mjs",
+    "catalog": "node scripts/build-catalog.mjs",
+    "predev": "node scripts/build-catalog.mjs",
+    "prebuild": "node scripts/build-catalog.mjs",
+    "pretypecheck": "node scripts/build-catalog.mjs"
   },
   "dependencies": {
     "@kornfield/shared": "*",

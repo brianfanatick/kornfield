@@ -18,6 +18,7 @@ export default async function Login({ searchParams }: { searchParams: Promise<{ 
             <p className="rounded-md bg-gold-light p-4 text-sm">Sign-in isn't set up on this deployment yet. Add <code>NEXT_PUBLIC_SUPABASE_URL</code> and <code>NEXT_PUBLIC_SUPABASE_ANON_KEY</code> to the environment.</p>
           )}
         </div>
+        <p className="mt-6 text-center text-sm">New here? <Link href="/signup" className="font-semibold text-brand-dark">Create an account</Link></p>
       </div>
     </div>
   );

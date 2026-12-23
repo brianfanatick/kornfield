@@ -1,0 +1,1212 @@
+{
+ "client": "Platinum Federal Credit Union",
+ "source_category": "Platinum Federal (id 550)",
+ "exported": "2026-12-23",
+ "products": [
+  {
+   "id": 4075,
+   "name": "Men’s Easy Blend Polo T-shirt",
+   "slug": "mens-easy-blend-polo-t-shirt",
+   "sku": "M265",
+   "type": "variable",
+   "woo_url": "https://kornfieldonline.com/product/mens-easy-blend-polo-t-shirt/",
+   "categories": [
+    "Platinum Federal"
+   ],
+   "price": 28.0,
+   "regular_price": 28.0,
+   "short_description": "",
+   "description": "Product Specifications:\n\nXS\nS\nM\nL\nXL\n2XL\n3XL\n4XL\n5XL\n6XL\n\nBody Length\n28.25\n29\n29.75\n30.5\n31.25\n32\n33\n33\n33\n33\n\nBody Width\n19.00\n20.50\n22.00\n23.50\n25.00\n26.50\n28.00\n29.50\n31.00\n32.50\n\nSleeve Length\n18.88\n19.50\n20.13\n20.75\n21.38\n22.00\n22.63\n23.13\n23.63\n24.25\n\nSize Chart:\n\nXS\nS\nM\nL\nXL\n2XL\n3XL\n4XL\n5XL\n6XL\n\nChest\n32-34\n35-38\n39-41\n42-45\n46-49\n50-52\n53-56\n57-60\n61-64\n65-67",
+   "description_html": "<h5><strong>Product Specifications:</strong></h5>\n<table style=\"border: 1px solid lightgray;margin: 15px 0px 25px\">\n<thead>\n<tr>\n<th></th>\n<th>XS</th>\n<th>S</th>\n<th>M</th>\n<th>L</th>\n<th>XL</th>\n<th>2XL</th>\n<th>3XL</th>\n<th>4XL</th>\n<th>5XL</th>\n<th>6XL</th>\n</tr>\n</thead>\n<tbody>\n<tr>\n<th>Body Length</th>\n<td>28.25</td>\n<td>29</td>\n<td>29.75</td>\n<td>30.5</td>\n<td>31.25</td>\n<td>32</td>\n<td>33</td>\n<td>33</td>\n<td>33</td>\n<td>33</td>\n</tr>\n<tr>\n<th>Body Width</th>\n<td>19.00</td>\n<td>20.50</td>\n<td>22.00</td>\n<td>23.50</td>\n<td>25.00</td>\n<td>26.50</td>\n<td>28.00</td>\n<td>29.50</td>\n<td>31.00</td>\n<td>32.50</td>\n</tr>\n<tr>\n<th>Sleeve Length</th>\n<td>18.88</td>\n<td>19.50</td>\n<td>20.13</td>\n<td>20.75</td>\n<td>21.38</td>\n<td>22.00</td>\n<td>22.63</td>\n<td>23.13</td>\n<td>23.63</td>\n<td>24.25</td>\n</tr>\n</tbody>\n</table>\n<h5><strong>Size Chart:</strong></h5>\n<table style=\"border: 1px solid lightgray;margin: 15px 0px 25px\">\n<thead>\n<tr>\n<th></th>\n<th>XS</th>\n<th>S</th>\n<th>M</th>\n<th>L</th>\n<th>XL</th>\n<th>2XL</th>\n<th>3XL</th>\n<th>4XL</th>\n<th>5XL</th>\n<th>6XL</th>\n</tr>\n</thead>\n<tbody>\n<tr>\n<th>Chest</th>\n<td>32-34</td>\n<td>35-38</td>\n<td>39-41</td>\n<td>42-45</td>\n<td>46-49</td>\n<td>50-52</td>\n<td>53-56</td>\n<td>57-60</td>\n<td>61-64</td>\n<td>65-67</td>\n</tr>\n</tbody>\n</table>",
+   "images": [
+    {
+     "src": "https://kornfieldonline.com/wp-content/uploads/2026/06/new-added-men-polo-_page-0001-scaled.jpg",
+     "alt": ""
+    }
+   ],
+   "attributes": [
+    {
+     "name": "Size",
+     "values": [
+      "XS",
+      "S",
+      "M",
+      "L",
+      "XL",
+      "2XL",
+      "3XL",
+      "4XL",
+      "5XL",
+      "6XL"
+     ]
+    }
+   ],
+   "variations": [
+    {
+     "id": 4077,
+     "options": {
+      "Size": "XS"
+     },
+     "price": 28.0,
+     "sku": "M265"
+    },
+    {
+     "id": 4078,
+     "options": {
+      "Size": "S"
+     },
+     "price": 28.0,
+     "sku": "M265"
+    },
+    {
+     "id": 4079,
+     "options": {
+      "Size": "M"
+     },
+     "price": 28.0,
+     "sku": "M265"
+    },
+    {
+     "id": 4080,
+     "options": {
+      "Size": "L"
+     },
+     "price": 28.0,
+     "sku": "M265"
+    },
+    {
+     "id": 4081,
+     "options": {
+      "Size": "XL"
+     },
+     "price": 28.0,
+     "sku": "M265"
+    },
+    {
+     "id": 4082,
+     "options": {
+      "Size": "2XL"
+     },
+     "price": 28.0,
+     "sku": "M265"
+    },
+    {
+     "id": 4083,
+     "options": {
+      "Size": "3XL"
+     },
+     "price": 28.0,
+     "sku": "M265"
+    },
+    {
+     "id": 4084,
+     "options": {
+      "Size": "4XL"
+     },
+     "price": 28.0,
+     "sku": "M265"
+    },
+    {
+     "id": 4085,
+     "options": {
+      "Size": "5XL"
+     },
+     "price": 28.0,
+     "sku": "M265"
+    },
+    {
+     "id": 4086,
+     "options": {
+      "Size": "6XL"
+     },
+     "price": 28.0,
+     "sku": "M265"
+    }
+   ]
+  },
+  {
+   "id": 4049,
+   "name": "Platinum Federal Credit Union Can Cooler",
+   "slug": "platinum-federal-credit-union-can-cooler",
+   "sku": "LBH22",
+   "type": "simple",
+   "woo_url": "https://kornfieldonline.com/product/platinum-federal-credit-union-can-cooler/",
+   "categories": [
+    "Platinum Federal"
+   ],
+   "price": 20.0,
+   "regular_price": 20.0,
+   "short_description": "",
+   "description": "",
+   "description_html": "",
+   "images": [
+    {
+     "src": "https://kornfieldonline.com/wp-content/uploads/2026/05/Platinum-Federal-Credit-Union-Can-Cooler.png",
+     "alt": ""
+    }
+   ],
+   "attributes": []
+  },
+  {
+   "id": 4048,
+   "name": "Platinum Federal Credit Union Vacuum Insulated Water Bottle Black",
+   "slug": "platinum-federal-credit-union-vacuum-insulated-water-bottle-black",
+   "sku": "LWB202",
+   "type": "simple",
+   "woo_url": "https://kornfieldonline.com/product/platinum-federal-credit-union-vacuum-insulated-water-bottle-black/",
+   "categories": [
+    "Platinum Federal"
+   ],
+   "price": 30.0,
+   "regular_price": 30.0,
+   "short_description": "",
+   "description": "",
+   "description_html": "",
+   "images": [
+    {
+     "src": "https://kornfieldonline.com/wp-content/uploads/2026/05/Platinum-Federal-Credit-Union-Vacuum-Insulated-Water-Bottle-Black.png",
+     "alt": ""
+    }
+   ],
+   "attributes": []
+  },
+  {
+   "id": 4047,
+   "name": "Platinum Federal Credit Union Women’s Polo Shirt",
+   "slug": "platinum-federal-credit-union-womens-polo-shirt",
+   "sku": "M265W",
+   "type": "variable",
+   "woo_url": "https://kornfieldonline.com/product/platinum-federal-credit-union-womens-polo-shirt/",
+   "categories": [
+    "Platinum Federal"
+   ],
+   "price": 28.0,
+   "regular_price": 28.0,
+   "short_description": "",
+   "description": "Product Specifications:\n\nXS\nS\nM\nL\nXL\n2XL\n3XL\n4XL\n\nBody Length\n24.00\n24.75\n25.50\n26.25\n27.00\n27.75\n27.75\n29.00\n\nBody Width\n17.50\n18.50\n19.50\n21.00\n22.50\n24.00\n25.50\n28.50\n\nSleeve Length\n15.00\n15.50\n16.00\n16.63\n17.25\n17.88\n18.50\n19.12\n\nSize Chart:\n\nXS\nS\nM\nL\nXL\n2XL\n3XL\n\nChest\n31-32\n33-35\n36-38!\n39-42\n43-45\n46-49\n50-53",
+   "description_html": "<h5><strong>Product Specifications:</strong></h5>\n<table style=\"border: 1px solid lightgray;margin: 15px 0px 25px\">\n<thead>\n<tr>\n<th></th>\n<th>XS</th>\n<th>S</th>\n<th>M</th>\n<th>L</th>\n<th>XL</th>\n<th>2XL</th>\n<th>3XL</th>\n<th>4XL</th>\n</tr>\n</thead>\n<tbody>\n<tr>\n<th>Body Length</th>\n<td>24.00</td>\n<td>24.75</td>\n<td>25.50</td>\n<td>26.25</td>\n<td>27.00</td>\n<td>27.75</td>\n<td>27.75</td>\n<td>29.00</td>\n</tr>\n<tr>\n<th>Body Width</th>\n<td>17.50</td>\n<td>18.50</td>\n<td>19.50</td>\n<td>21.00</td>\n<td>22.50</td>\n<td>24.00</td>\n<td>25.50</td>\n<td>28.50</td>\n</tr>\n<tr>\n<th>Sleeve Length</th>\n<td>15.00</td>\n<td>15.50</td>\n<td>16.00</td>\n<td>16.63</td>\n<td>17.25</td>\n<td>17.88</td>\n<td>18.50</td>\n<td>19.12</td>\n</tr>\n</tbody>\n</table>\n<h5><strong>Size Chart:</strong></h5>\n<table style=\"border: 1px solid lightgray;margin: 15px 0px 25px\">\n<thead>\n<tr>\n<th></th>\n<th>XS</th>\n<th>S</th>\n<th>M</th>\n<th>L</th>\n<th>XL</th>\n<th>2XL</th>\n<th>3XL</th>\n</tr>\n</thead>\n<tbody>\n<tr>\n<th>Chest</th>\n<td>31-32</td>\n<td>33-35</td>\n<td>36-38!</td>\n<td>39-42</td>\n<td>43-45</td>\n<td>46-49</td>\n<td>50-53</td>\n</tr>\n</tbody>\n</table>",
+   "images": [
+    {
+     "src": "https://kornfieldonline.com/wp-content/uploads/2026/05/Platinum-Federal-Credit-Union-Womens-Polo-Shirt.png",
+     "alt": ""
+    }
+   ],
+   "attributes": [
+    {
+     "name": "Size",
+     "values": [
+      "XS",
+      "S",
+      "M",
+      "L",
+      "XL",
+      "2XL",
+      "3XL"
+     ]
+    }
+   ],
+   "variations": [
+    {
+     "id": 4067,
+     "options": {
+      "Size": "XS"
+     },
+     "price": 28.0,
+     "sku": "M265W"
+    },
+    {
+     "id": 4068,
+     "options": {
+      "Size": "S"
+     },
+     "price": 28.0,
+     "sku": "M265W"
+    },
+    {
+     "id": 4069,
+     "options": {
+      "Size": "M"
+     },
+     "price": 28.0,
+     "sku": "M265W"
+    },
+    {
+     "id": 4070,
+     "options": {
+      "Size": "L"
+     },
+     "price": 28.0,
+     "sku": "M265W"
+    },
+    {
+     "id": 4071,
+     "options": {
+      "Size": "XL"
+     },
+     "price": 28.0,
+     "sku": "M265W"
+    },
+    {
+     "id": 4072,
+     "options": {
+      "Size": "2XL"
+     },
+     "price": 28.0,
+     "sku": "M265W"
+    },
+    {
+     "id": 4073,
+     "options": {
+      "Size": "3XL"
+     },
+     "price": 28.0,
+     "sku": "M265W"
+    }
+   ]
+  },
+  {
+   "id": 4046,
+   "name": "Platinum Federal Credit Union Vacuum Insulated Water Bottle",
+   "slug": "platinum-federal-credit-union-vacuum-insulated-water-bottle",
+   "sku": "SWB930",
+   "type": "simple",
+   "woo_url": "https://kornfieldonline.com/product/platinum-federal-credit-union-vacuum-insulated-water-bottle/",
+   "categories": [
+    "Platinum Federal"
+   ],
+   "price": 30.0,
+   "regular_price": 30.0,
+   "short_description": "",
+   "description": "",
+   "description_html": "",
+   "images": [
+    {
+     "src": "https://kornfieldonline.com/wp-content/uploads/2026/05/Platinum-Federal-Credit-Union-Vacuum-Insulated-Water-Bottle.png",
+     "alt": ""
+    }
+   ],
+   "attributes": []
+  },
+  {
+   "id": 4045,
+   "name": "Platinum Federal Credit Union Water Bottle White",
+   "slug": "platinum-federal-credit-union-water-bottle-white",
+   "sku": "SB20W",
+   "type": "simple",
+   "woo_url": "https://kornfieldonline.com/product/platinum-federal-credit-union-water-bottle-white/",
+   "categories": [
+    "Platinum Federal"
+   ],
+   "price": 18.0,
+   "regular_price": 18.0,
+   "short_description": "",
+   "description": "",
+   "description_html": "",
+   "images": [
+    {
+     "src": "https://kornfieldonline.com/wp-content/uploads/2026/05/Platinum-Federal-Credit-Union-Water-Bottle-White.png",
+     "alt": ""
+    }
+   ],
+   "attributes": []
+  },
+  {
+   "id": 4044,
+   "name": "Platinum Federal Credit Union Travel Mug Blue",
+   "slug": "platinum-federal-credit-union-travel-mug-blue",
+   "sku": "LCM111",
+   "type": "simple",
+   "woo_url": "https://kornfieldonline.com/product/platinum-federal-credit-union-travel-mug-blue/",
+   "categories": [
+    "Platinum Federal"
+   ],
+   "price": 20.0,
+   "regular_price": 20.0,
+   "short_description": "",
+   "description": "",
+   "description_html": "",
+   "images": [
+    {
+     "src": "https://kornfieldonline.com/wp-content/uploads/2026/05/Platinum-Federal-Credit-Union-Travel-Mug-Blue.png",
+     "alt": ""
+    }
+   ],
+   "attributes": []
+  },
+  {
+   "id": 4043,
+   "name": "Platinum Federal Credit Union Coffee Tumbler",
+   "slug": "platinum-federal-credit-union-coffee-tumbler",
+   "sku": "LTM073",
+   "type": "simple",
+   "woo_url": "https://kornfieldonline.com/product/platinum-federal-credit-union-coffee-tumbler/",
+   "categories": [
+    "Platinum Federal"
+   ],
+   "price": 15.0,
+   "regular_price": 15.0,
+   "short_description": "",
+   "description": "",
+   "description_html": "",
+   "images": [
+    {
+     "src": "https://kornfieldonline.com/wp-content/uploads/2026/05/Platinum-Federal-Credit-Union-Coffee-Tumbler.png",
+     "alt": ""
+    }
+   ],
+   "attributes": []
+  },
+  {
+   "id": 4042,
+   "name": "Platinum Federal Credit Union Tumbler with Handle",
+   "slug": "platinum-federal-credit-union-tumbler-with-handle",
+   "sku": "LTM7432",
+   "type": "simple",
+   "woo_url": "https://kornfieldonline.com/product/platinum-federal-credit-union-tumbler-with-handle/",
+   "categories": [
+    "Platinum Federal"
+   ],
+   "price": 30.0,
+   "regular_price": 30.0,
+   "short_description": "",
+   "description": "",
+   "description_html": "",
+   "images": [
+    {
+     "src": "https://kornfieldonline.com/wp-content/uploads/2026/05/Platinum-Federal-Credit-Union-Tumbler-with-Handle.png",
+     "alt": ""
+    }
+   ],
+   "attributes": []
+  },
+  {
+   "id": 4041,
+   "name": "Platinum Federal Credit Union Travel Mug",
+   "slug": "platinum-federal-credit-union-travel-mug",
+   "sku": "LCM102",
+   "type": "simple",
+   "woo_url": "https://kornfieldonline.com/product/platinum-federal-credit-union-travel-mug/",
+   "categories": [
+    "Platinum Federal"
+   ],
+   "price": 20.0,
+   "regular_price": 20.0,
+   "short_description": "",
+   "description": "",
+   "description_html": "",
+   "images": [
+    {
+     "src": "https://kornfieldonline.com/wp-content/uploads/2026/05/Platinum-Federal-Credit-Union-Travel-Mug.png",
+     "alt": ""
+    }
+   ],
+   "attributes": []
+  },
+  {
+   "id": 4040,
+   "name": "Platinum Federal Credit Union Journal",
+   "slug": "platinum-federal-credit-union-journal",
+   "sku": "GFT654",
+   "type": "simple",
+   "woo_url": "https://kornfieldonline.com/product/platinum-federal-credit-union-journal/",
+   "categories": [
+    "Platinum Federal"
+   ],
+   "price": 20.0,
+   "regular_price": 20.0,
+   "short_description": "",
+   "description": "",
+   "description_html": "",
+   "images": [
+    {
+     "src": "https://kornfieldonline.com/wp-content/uploads/2026/05/Platinum-Federal-Credit-Union-Journal.png",
+     "alt": ""
+    }
+   ],
+   "attributes": []
+  },
+  {
+   "id": 4039,
+   "name": "Platinum Federal Credit Union Mug Grey",
+   "slug": "platinum-federal-credit-union-mug-grey",
+   "sku": "LMG68",
+   "type": "simple",
+   "woo_url": "https://kornfieldonline.com/product/platinum-federal-credit-union-mug-grey/",
+   "categories": [
+    "Platinum Federal"
+   ],
+   "price": 17.0,
+   "regular_price": 17.0,
+   "short_description": "",
+   "description": "",
+   "description_html": "",
+   "images": [
+    {
+     "src": "https://kornfieldonline.com/wp-content/uploads/2026/05/Platinum-Federal-Credit-Union-Mug-Grey.png",
+     "alt": ""
+    }
+   ],
+   "attributes": []
+  },
+  {
+   "id": 4038,
+   "name": "Platinum Federal Credit Union Water Bottle",
+   "slug": "platinum-federal-credit-union-water-bottle",
+   "sku": "SB205",
+   "type": "simple",
+   "woo_url": "https://kornfieldonline.com/product/platinum-federal-credit-union-water-bottle/",
+   "categories": [
+    "Platinum Federal"
+   ],
+   "price": 18.0,
+   "regular_price": 18.0,
+   "short_description": "",
+   "description": "",
+   "description_html": "",
+   "images": [
+    {
+     "src": "https://kornfieldonline.com/wp-content/uploads/2026/05/Platinum-Federal-Credit-Union-Water-Bottle.png",
+     "alt": ""
+    }
+   ],
+   "attributes": []
+  },
+  {
+   "id": 4037,
+   "name": "Platinum Federal Credit Union Notebook Mini",
+   "slug": "platinum-federal-credit-union-notebook-mini",
+   "sku": "LZB250",
+   "type": "simple",
+   "woo_url": "https://kornfieldonline.com/product/platinum-federal-credit-union-notebook-mini/",
+   "categories": [
+    "Platinum Federal"
+   ],
+   "price": 15.0,
+   "regular_price": 15.0,
+   "short_description": "",
+   "description": "",
+   "description_html": "",
+   "images": [
+    {
+     "src": "https://kornfieldonline.com/wp-content/uploads/2026/05/Platinum-Federal-Credit-Union-Notebook-Mini.png",
+     "alt": ""
+    }
+   ],
+   "attributes": []
+  },
+  {
+   "id": 4036,
+   "name": "Platinum Federal Credit Union Notebook",
+   "slug": "platinum-federal-credit-union-notebook",
+   "sku": "LZB251",
+   "type": "simple",
+   "woo_url": "https://kornfieldonline.com/product/platinum-federal-credit-union-notebook/",
+   "categories": [
+    "Platinum Federal"
+   ],
+   "price": 20.0,
+   "regular_price": 20.0,
+   "short_description": "",
+   "description": "",
+   "description_html": "",
+   "images": [
+    {
+     "src": "https://kornfieldonline.com/wp-content/uploads/2026/05/Platinum-Federal-Credit-Union-Notebook.png",
+     "alt": ""
+    }
+   ],
+   "attributes": []
+  },
+  {
+   "id": 4035,
+   "name": "Platinum Federal Credit Union Tumbler",
+   "slug": "platinum-federal-credit-union-tumbler",
+   "sku": "STM631",
+   "type": "simple",
+   "woo_url": "https://kornfieldonline.com/product/platinum-federal-credit-union-tumbler/",
+   "categories": [
+    "Platinum Federal"
+   ],
+   "price": 19.0,
+   "regular_price": 19.0,
+   "short_description": "",
+   "description": "",
+   "description_html": "",
+   "images": [
+    {
+     "src": "https://kornfieldonline.com/wp-content/uploads/2026/05/Platinum-Federal-Credit-Union-Tumbler-e1780072557135.png",
+     "alt": ""
+    }
+   ],
+   "attributes": []
+  },
+  {
+   "id": 4034,
+   "name": "Platinum FCU Mug",
+   "slug": "platinum-fcu-mug",
+   "sku": "LMG63",
+   "type": "simple",
+   "woo_url": "https://kornfieldonline.com/product/platinum-fcu-mug/",
+   "categories": [
+    "Platinum Federal"
+   ],
+   "price": 14.0,
+   "regular_price": 14.0,
+   "short_description": "",
+   "description": "",
+   "description_html": "",
+   "images": [
+    {
+     "src": "https://kornfieldonline.com/wp-content/uploads/2026/05/Platinum-FCU-Mug.png",
+     "alt": ""
+    }
+   ],
+   "attributes": []
+  },
+  {
+   "id": 4033,
+   "name": "Platinum FCU Diary",
+   "slug": "platinum-fcu-diary",
+   "sku": "GFT932",
+   "type": "simple",
+   "woo_url": "https://kornfieldonline.com/product/platinum-fcu-diary/",
+   "categories": [
+    "Platinum Federal"
+   ],
+   "price": 20.0,
+   "regular_price": 20.0,
+   "short_description": "",
+   "description": "",
+   "description_html": "",
+   "images": [
+    {
+     "src": "https://kornfieldonline.com/wp-content/uploads/2026/05/Platinum-FCU-Diary.png",
+     "alt": ""
+    }
+   ],
+   "attributes": []
+  },
+  {
+   "id": 3701,
+   "name": "Women’s Cardigans",
+   "slug": "womens-cardigans",
+   "sku": "",
+   "type": "variable",
+   "woo_url": "https://kornfieldonline.com/product/womens-cardigans/",
+   "categories": [
+    "Platinum Federal"
+   ],
+   "price": 53.0,
+   "regular_price": 53.0,
+   "short_description": "",
+   "description": "Product Specifications:\n\nXS\nS\nM\nL\nXL\n2XL\n3XL\n\nBody Width\n17\n18\n19.5\n21.5\n23\n25\n27\n\nFull Body Length\n25.5\n26\n27\n28\n29\n30\n30.5\n\nSleeve Length\n30\n31\n32\n33\n34\n35\n35.5\n\nSize Chart:\n\nXS\nS\nM\nL\nXL\n2XL\n3XL\n\nChest\n31-32\n33-35\n36-38\n39-42\n43-45\n46-49\n50-53",
+   "description_html": "<h5><strong>Product Specifications:</strong></h5>\n<table style=\"border: 1px solid lightgray;margin: 15px 0px 25px\">\n<thead>\n<tr>\n<th></th>\n<th>XS</th>\n<th>S</th>\n<th>M</th>\n<th>L</th>\n<th>XL</th>\n<th>2XL</th>\n<th>3XL</th>\n</tr>\n</thead>\n<tbody>\n<tr>\n<th>Body Width</th>\n<td>17</td>\n<td>18</td>\n<td>19.5</td>\n<td>21.5</td>\n<td>23</td>\n<td>25</td>\n<td>27</td>\n</tr>\n<tr>\n<th>Full Body Length</th>\n<td>25.5</td>\n<td>26</td>\n<td>27</td>\n<td>28</td>\n<td>29</td>\n<td>30</td>\n<td>30.5</td>\n</tr>\n<tr>\n<th>Sleeve Length</th>\n<td>30</td>\n<td>31</td>\n<td>32</td>\n<td>33</td>\n<td>34</td>\n<td>35</td>\n<td>35.5</td>\n</tr>\n</tbody>\n</table>\n<h5><strong>Size Chart:</strong></h5>\n<table style=\"border: 1px solid lightgray;margin: 15px 0px 25px\">\n<thead>\n<tr>\n<th></th>\n<th>XS</th>\n<th>S</th>\n<th>M</th>\n<th>L</th>\n<th>XL</th>\n<th>2XL</th>\n<th>3XL</th>\n</tr>\n</thead>\n<tbody>\n<tr>\n<th>Chest</th>\n<td>31-32</td>\n<td>33-35</td>\n<td>36-38</td>\n<td>39-42</td>\n<td>43-45</td>\n<td>46-49</td>\n<td>50-53</td>\n</tr>\n</tbody>\n</table>",
+   "images": [],
+   "attributes": [
+    {
+     "name": "Size",
+     "values": [
+      "XS",
+      "S",
+      "M",
+      "L",
+      "XL",
+      "2XL",
+      "3XL"
+     ]
+    },
+    {
+     "name": "Color",
+     "values": [
+      "Navy",
+      "Black",
+      "Royal Blue",
+      "Heather Gray"
+     ]
+    }
+   ],
+   "variations": [
+    {
+     "id": 3739,
+     "options": {
+      "Size": null,
+      "Color": "Black"
+     },
+     "price": 53.0,
+     "sku": ""
+    },
+    {
+     "id": 3738,
+     "options": {
+      "Size": null,
+      "Color": "Navy"
+     },
+     "price": 53.0,
+     "sku": ""
+    },
+    {
+     "id": 3737,
+     "options": {
+      "Size": null,
+      "Color": "Royal Blue"
+     },
+     "price": 53.0,
+     "sku": ""
+    },
+    {
+     "id": 3703,
+     "options": {
+      "Size": null,
+      "Color": "Heather Gray"
+     },
+     "price": 53.0,
+     "sku": ""
+    }
+   ]
+  },
+  {
+   "id": 3698,
+   "name": "Men’s Quarter Zip Sweater",
+   "slug": "mens-quarter-zip-sweater",
+   "sku": "",
+   "type": "variable",
+   "woo_url": "https://kornfieldonline.com/product/mens-quarter-zip-sweater/",
+   "categories": [
+    "Platinum Federal"
+   ],
+   "price": 53.0,
+   "regular_price": 53.0,
+   "short_description": "",
+   "description": "Product Specifications:\n\nXS\nS\nM\nL\nXL\n2XL\n3XL\n4XL\n\nBody Length\n26.5\n27\n28\n29\n30\n31\n32\n32.5\n\nBody Width\n18.5\n20.5\n22\n24\n26\n28\n30\n32\n\nSleeve Length\n33.5\n34\n35\n36\n37\n38\n39\n39.5",
+   "description_html": "<h5><strong>Product Specifications:</strong></h5>\n<table style=\"border: 1px solid lightgray;margin: 15px 0px 25px\">\n<thead>\n<tr>\n<th></th>\n<th>XS</th>\n<th>S</th>\n<th>M</th>\n<th>L</th>\n<th>XL</th>\n<th>2XL</th>\n<th>3XL</th>\n<th>4XL</th>\n</tr>\n</thead>\n<tbody>\n<tr>\n<th>Body Length</th>\n<td>26.5</td>\n<td>27</td>\n<td>28</td>\n<td>29</td>\n<td>30</td>\n<td>31</td>\n<td>32</td>\n<td>32.5</td>\n</tr>\n<tr>\n<th>Body Width</th>\n<td>18.5</td>\n<td>20.5</td>\n<td>22</td>\n<td>24</td>\n<td>26</td>\n<td>28</td>\n<td>30</td>\n<td>32</td>\n</tr>\n<tr>\n<th>Sleeve Length</th>\n<td>33.5</td>\n<td>34</td>\n<td>35</td>\n<td>36</td>\n<td>37</td>\n<td>38</td>\n<td>39</td>\n<td>39.5</td>\n</tr>\n</tbody>\n</table>",
+   "images": [],
+   "attributes": [
+    {
+     "name": "Size",
+     "values": [
+      "XS",
+      "S",
+      "M",
+      "L",
+      "XL",
+      "2XL",
+      "3XL",
+      "4XL"
+     ]
+    },
+    {
+     "name": "Color",
+     "values": [
+      "Black",
+      "Navy",
+      "Heather Gray"
+     ]
+    }
+   ],
+   "variations": [
+    {
+     "id": 3750,
+     "options": {
+      "Size": null,
+      "Color": "Navy"
+     },
+     "price": 53.0,
+     "sku": ""
+    },
+    {
+     "id": 3751,
+     "options": {
+      "Size": null,
+      "Color": "Black"
+     },
+     "price": 53.0,
+     "sku": ""
+    },
+    {
+     "id": 3700,
+     "options": {
+      "Size": null,
+      "Color": "Heather Gray"
+     },
+     "price": 53.0,
+     "sku": ""
+    }
+   ]
+  },
+  {
+   "id": 3695,
+   "name": "Ladies Sweater Vest",
+   "slug": "ladies-sweater-vest",
+   "sku": "",
+   "type": "variable",
+   "woo_url": "https://kornfieldonline.com/product/ladies-sweater-vest/",
+   "categories": [
+    "Platinum Federal"
+   ],
+   "price": 44.0,
+   "regular_price": 44.0,
+   "short_description": "",
+   "description": "Product Specifications:\n\nXS\nS\nM\nL\nXL\n2XL\n3XL\n\nBody Width\n17\n18\n19.5\n21.5\n23\n25\n27\n\nFull Body Length\n24.5\n25\n26\n27\n28\n29\n29.5\n\nSize Chart:\n\nXS\nS\nM\nL\nXL\n2XL\n3XL\n\nChest\n31-32\n33-35\n36-38\n39-42\n43-45\n46-49\n50-56",
+   "description_html": "<h5><strong>Product Specifications:</strong></h5>\n<table style=\"border: 1px solid lightgray;margin: 15px 0px 25px\">\n<thead>\n<tr>\n<th></th>\n<th>XS</th>\n<th>S</th>\n<th>M</th>\n<th>L</th>\n<th>XL</th>\n<th>2XL</th>\n<th>3XL</th>\n</tr>\n</thead>\n<tbody>\n<tr>\n<th>Body Width</th>\n<td>17</td>\n<td>18</td>\n<td>19.5</td>\n<td>21.5</td>\n<td>23</td>\n<td>25</td>\n<td>27</td>\n</tr>\n<tr>\n<th>Full Body Length</th>\n<td>24.5</td>\n<td>25</td>\n<td>26</td>\n<td>27</td>\n<td>28</td>\n<td>29</td>\n<td>29.5</td>\n</tr>\n</tbody>\n</table>\n<h5><strong>Size Chart:</strong></h5>\n<table style=\"border: 1px solid lightgray;margin: 15px 0px 25px\">\n<thead>\n<tr>\n<th></th>\n<th>XS</th>\n<th>S</th>\n<th>M</th>\n<th>L</th>\n<th>XL</th>\n<th>2XL</th>\n<th>3XL</th>\n</tr>\n</thead>\n<tbody>\n<tr>\n<th>Chest</th>\n<td>31-32</td>\n<td>33-35</td>\n<td>36-38</td>\n<td>39-42</td>\n<td>43-45</td>\n<td>46-49</td>\n<td>50-56</td>\n</tr>\n</tbody>\n</table>",
+   "images": [],
+   "attributes": [
+    {
+     "name": "Size",
+     "values": [
+      "XS",
+      "S",
+      "M",
+      "L",
+      "XL",
+      "2XL",
+      "3XL"
+     ]
+    },
+    {
+     "name": "Color",
+     "values": [
+      "Black",
+      "Navy",
+      "Heather Gray"
+     ]
+    }
+   ],
+   "variations": [
+    {
+     "id": 3744,
+     "options": {
+      "Size": null,
+      "Color": "Navy"
+     },
+     "price": 44.0,
+     "sku": ""
+    },
+    {
+     "id": 3745,
+     "options": {
+      "Size": null,
+      "Color": "Black"
+     },
+     "price": 44.0,
+     "sku": ""
+    },
+    {
+     "id": 3696,
+     "options": {
+      "Size": null,
+      "Color": "Heather Gray"
+     },
+     "price": 44.0,
+     "sku": ""
+    }
+   ]
+  },
+  {
+   "id": 3690,
+   "name": "Men’s Sweater Vests",
+   "slug": "mens-sweater-vests",
+   "sku": "",
+   "type": "variable",
+   "woo_url": "https://kornfieldonline.com/product/mens-sweater-vests/",
+   "categories": [
+    "Platinum Federal"
+   ],
+   "price": 44.0,
+   "regular_price": 44.0,
+   "short_description": "",
+   "description": "Product Specifications:\n\nXS\nS\nM\nL\nXL\n2XL\n3XL\n4XL\n5XL\n6XL\n\nBody Width\n18.5\n20.5\n22\n24\n26\n27.5\n29.5\n31.5\n33.5\n35.5\n\nFull Body Length\n26.5\n27\n28\n29\n30\n31\n32\n32.5\n33\n33.5\n\nSize Chart:\n\nXS\nS\nM\nL\nXL\n2XL\n3XL\n4XL\n5XL\n6XL\n\nChest\n32-34\n35-38\n39-41\n42-45\n46-49\n50-52\n53-56\n57-60\n61-64\n65-68",
+   "description_html": "<h5><strong>Product Specifications:</strong></h5>\n<table style=\"border: 1px solid lightgray;margin: 15px 0px 25px\">\n<thead>\n<tr>\n<th></th>\n<th>XS</th>\n<th>S</th>\n<th>M</th>\n<th>L</th>\n<th>XL</th>\n<th>2XL</th>\n<th>3XL</th>\n<th>4XL</th>\n<th>5XL</th>\n<th>6XL</th>\n</tr>\n</thead>\n<tbody>\n<tr>\n<th>Body Width</th>\n<td>18.5</td>\n<td>20.5</td>\n<td>22</td>\n<td>24</td>\n<td>26</td>\n<td>27.5</td>\n<td>29.5</td>\n<td>31.5</td>\n<td>33.5</td>\n<td>35.5</td>\n</tr>\n<tr>\n<th>Full Body Length</th>\n<td>26.5</td>\n<td>27</td>\n<td>28</td>\n<td>29</td>\n<td>30</td>\n<td>31</td>\n<td>32</td>\n<td>32.5</td>\n<td>33</td>\n<td>33.5</td>\n</tr>\n</tbody>\n</table>\n<h5><strong>Size Chart:</strong></h5>\n<table style=\"border: 1px solid lightgray;margin: 15px 0px 25px\">\n<thead>\n<tr>\n<th></th>\n<th>XS</th>\n<th>S</th>\n<th>M</th>\n<th>L</th>\n<th>XL</th>\n<th>2XL</th>\n<th>3XL</th>\n<th>4XL</th>\n<th>5XL</th>\n<th>6XL</th>\n</tr>\n</thead>\n<tbody>\n<tr>\n<th>Chest</th>\n<td>32-34</td>\n<td>35-38</td>\n<td>39-41</td>\n<td>42-45</td>\n<td>46-49</td>\n<td>50-52</td>\n<td>53-56</td>\n<td>57-60</td>\n<td>61-64</td>\n<td>65-68</td>\n</tr>\n</tbody>\n</table>",
+   "images": [],
+   "attributes": [
+    {
+     "name": "Size",
+     "values": [
+      "XS",
+      "S",
+      "M",
+      "L",
+      "XL",
+      "2XL",
+      "3XL",
+      "4XL",
+      "5XL",
+      "6XL"
+     ]
+    },
+    {
+     "name": "Color",
+     "values": [
+      "Black",
+      "Navy",
+      "Heather Gray"
+     ]
+    }
+   ],
+   "variations": [
+    {
+     "id": 3733,
+     "options": {
+      "Size": null,
+      "Color": "Navy"
+     },
+     "price": 44.0,
+     "sku": ""
+    },
+    {
+     "id": 3734,
+     "options": {
+      "Size": null,
+      "Color": "Black"
+     },
+     "price": 44.0,
+     "sku": ""
+    },
+    {
+     "id": 3692,
+     "options": {
+      "Size": null,
+      "Color": "Heather Gray"
+     },
+     "price": 44.0,
+     "sku": ""
+    }
+   ]
+  },
+  {
+   "id": 3687,
+   "name": "Mens Long Sleeve Polo",
+   "slug": "mens-long-sleeve-polo-2",
+   "sku": "",
+   "type": "variable",
+   "woo_url": "https://kornfieldonline.com/product/mens-long-sleeve-polo-2/",
+   "categories": [
+    "Platinum Federal"
+   ],
+   "price": 44.0,
+   "regular_price": 44.0,
+   "short_description": "",
+   "description": "Product Specifications:\n\nS\nM\nL\nXL\n2XL\n3XL\n4XL\n5XL\n\nBody Length\n20.50\n22.00\n23.50\n25.00\n26.50\n28.00\n29.50\n31.00\n\nBody Width\n28.00\n29.25\n30.00\n30.75\n31.50\n32.25\n32.25\n32.25\n\nSleeve Length\n34.00\n35.00\n36.00\n37.00\n37.75\n38.50\n39.00\n39.50\n\nSize Chart:\n\nS\nM\nL\nXL\n2XL\n3XL\n4XL\n5XL\n\nChest\n35-38\n39-41\n42-45\n46-49\n50-52\n53-56\n57-60\n61-64",
+   "description_html": "<h5><strong>Product Specifications:</strong></h5>\n<table style=\"border: 1px solid lightgray;margin: 15px 0px 25px\">\n<thead>\n<tr>\n<th></th>\n<th>S</th>\n<th>M</th>\n<th>L</th>\n<th>XL</th>\n<th>2XL</th>\n<th>3XL</th>\n<th>4XL</th>\n<th>5XL</th>\n</tr>\n</thead>\n<tbody>\n<tr>\n<th>Body Length</th>\n<td>20.50</td>\n<td>22.00</td>\n<td>23.50</td>\n<td>25.00</td>\n<td>26.50</td>\n<td>28.00</td>\n<td>29.50</td>\n<td>31.00</td>\n</tr>\n<tr>\n<th>Body Width</th>\n<td>28.00</td>\n<td>29.25</td>\n<td>30.00</td>\n<td>30.75</td>\n<td>31.50</td>\n<td>32.25</td>\n<td>32.25</td>\n<td>32.25</td>\n</tr>\n<tr>\n<th>Sleeve Length</th>\n<td>34.00</td>\n<td>35.00</td>\n<td>36.00</td>\n<td>37.00</td>\n<td>37.75</td>\n<td>38.50</td>\n<td>39.00</td>\n<td>39.50</td>\n</tr>\n</tbody>\n</table>\n<h5><strong>Size Chart:</strong></h5>\n<table style=\"border: 1px solid lightgray;margin: 15px 0px 25px\">\n<thead>\n<tr>\n<th></th>\n<th>S</th>\n<th>M</th>\n<th>L</th>\n<th>XL</th>\n<th>2XL</th>\n<th>3XL</th>\n<th>4XL</th>\n<th>5XL</th>\n</tr>\n</thead>\n<tbody>\n<tr>\n<th>Chest</th>\n<td>35-38</td>\n<td>39-41</td>\n<td>42-45</td>\n<td>46-49</td>\n<td>50-52</td>\n<td>53-56</td>\n<td>57-60</td>\n<td>61-64</td>\n</tr>\n</tbody>\n</table>",
+   "images": [],
+   "attributes": [
+    {
+     "name": "Size",
+     "values": [
+      "S",
+      "M",
+      "L",
+      "XL",
+      "2XL",
+      "3XL",
+      "4XL",
+      "5XL"
+     ]
+    },
+    {
+     "name": "Color",
+     "values": [
+      "Black",
+      "Navy",
+      "Royal Blue",
+      "Red"
+     ]
+    }
+   ],
+   "variations": [
+    {
+     "id": 3721,
+     "options": {
+      "Size": null,
+      "Color": "Royal Blue"
+     },
+     "price": 44.0,
+     "sku": ""
+    },
+    {
+     "id": 3722,
+     "options": {
+      "Size": null,
+      "Color": "Navy"
+     },
+     "price": 44.0,
+     "sku": ""
+    },
+    {
+     "id": 3723,
+     "options": {
+      "Size": null,
+      "Color": "Black"
+     },
+     "price": 44.0,
+     "sku": ""
+    },
+    {
+     "id": 3689,
+     "options": {
+      "Size": null,
+      "Color": "Red"
+     },
+     "price": 44.0,
+     "sku": ""
+    }
+   ]
+  },
+  {
+   "id": 3684,
+   "name": "Ladies Long Sleeve Polo",
+   "slug": "ladies-long-sleeve-polo",
+   "sku": "",
+   "type": "variable",
+   "woo_url": "https://kornfieldonline.com/product/ladies-long-sleeve-polo/",
+   "categories": [
+    "Platinum Federal"
+   ],
+   "price": 44.0,
+   "regular_price": 44.0,
+   "short_description": "",
+   "description": "Product Specifications:\n\nXS\nS\nM\nL\nXL\n2XL\n3XL\n\nBody Length\n17.50\n18.50\n19.50\n21.00\n22.50\n24.00\n25.50\n\nBody Width\n23.75\n24.50\n25.25\n26.00\n26.75\n27.50\n27.50\n\nSleeve Length\n31.00\n31.50\n32.50\n33.50\n34.50\n35.13\n35.75\n\nSize Chart:\n\nXS\nS\nM\nL\nXL\n2XL\n3XL\n\nChest\n31-32\n33-35\n36-38\n39-42\n43-45\n46-49\n50-53",
+   "description_html": "<h5><strong>Product Specifications:</strong></h5>\n<table style=\"border: 1px solid lightgray;margin: 15px 0px 25px\">\n<thead>\n<tr>\n<th></th>\n<th>XS</th>\n<th>S</th>\n<th>M</th>\n<th>L</th>\n<th>XL</th>\n<th>2XL</th>\n<th>3XL</th>\n</tr>\n</thead>\n<tbody>\n<tr>\n<th>Body Length</th>\n<td>17.50</td>\n<td>18.50</td>\n<td>19.50</td>\n<td>21.00</td>\n<td>22.50</td>\n<td>24.00</td>\n<td>25.50</td>\n</tr>\n<tr>\n<th>Body Width</th>\n<td>23.75</td>\n<td>24.50</td>\n<td>25.25</td>\n<td>26.00</td>\n<td>26.75</td>\n<td>27.50</td>\n<td>27.50</td>\n</tr>\n<tr>\n<th>Sleeve Length</th>\n<td>31.00</td>\n<td>31.50</td>\n<td>32.50</td>\n<td>33.50</td>\n<td>34.50</td>\n<td>35.13</td>\n<td>35.75</td>\n</tr>\n</tbody>\n</table>\n<h5><strong>Size Chart:</strong></h5>\n<table style=\"border: 1px solid lightgray;margin: 15px 0px 25px\">\n<thead>\n<tr>\n<th></th>\n<th>XS</th>\n<th>S</th>\n<th>M</th>\n<th>L</th>\n<th>XL</th>\n<th>2XL</th>\n<th>3XL</th>\n</tr>\n</thead>\n<tbody>\n<tr>\n<th>Chest</th>\n<td>31-32</td>\n<td>33-35</td>\n<td>36-38</td>\n<td>39-42</td>\n<td>43-45</td>\n<td>46-49</td>\n<td>50-53</td>\n</tr>\n</tbody>\n</table>",
+   "images": [],
+   "attributes": [
+    {
+     "name": "Size",
+     "values": [
+      "XS",
+      "S",
+      "M",
+      "L",
+      "XL",
+      "2XL",
+      "3XL"
+     ]
+    },
+    {
+     "name": "Color",
+     "values": [
+      "Navy Blue",
+      "Black",
+      "Carbon",
+      "Red"
+     ]
+    }
+   ],
+   "variations": [
+    {
+     "id": 3727,
+     "options": {
+      "Size": null,
+      "Color": "Carbon"
+     },
+     "price": 44.0,
+     "sku": ""
+    },
+    {
+     "id": 3728,
+     "options": {
+      "Size": null,
+      "Color": "Black"
+     },
+     "price": 44.0,
+     "sku": ""
+    },
+    {
+     "id": 3729,
+     "options": {
+      "Size": null,
+      "Color": "Navy Blue"
+     },
+     "price": 44.0,
+     "sku": ""
+    },
+    {
+     "id": 3685,
+     "options": {
+      "Size": null,
+      "Color": "Red"
+     },
+     "price": 44.0,
+     "sku": ""
+    }
+   ]
+  },
+  {
+   "id": 3580,
+   "name": "Men’s Short Sleeve Polos",
+   "slug": "mens-short-sleeve-polos",
+   "sku": "",
+   "type": "variable",
+   "woo_url": "https://kornfieldonline.com/product/mens-short-sleeve-polos/",
+   "categories": [
+    "Platinum Federal"
+   ],
+   "price": 38.0,
+   "regular_price": 38.0,
+   "short_description": "",
+   "description": "Product Specifications:\n\nXS\nS\nM\nL\nXL\n2XL\n3XL\n4XL\n5XL\n6XL\n\nBody Length\n28.25\n29\n29.75\n30.5\n31.25\n32\n33\n33\n33\n33\n\nBody Width\n19.00\n20.50\n22.00\n23.50\n25.00\n26.50\n28.00\n29.50\n31.00\n32.50\n\nSleeve Length\n18.88\n19.50\n20.13\n20.75\n21.38\n22.00\n22.63\n23.13\n23.63\n24.25\n\nSize Chart:\n\nXS\nS\nM\nL\nXL\n2XL\n3XL\n4XL\n5XL\n6XL\n\nChest\n32-34\n35-38\n39-41\n42-45\n46-49\n50-52\n53-56\n57-60\n61-64\n65-67",
+   "description_html": "<h5><strong>Product Specifications:</strong></h5>\n<table style=\"border: 1px solid lightgray;margin: 15px 0px 25px\">\n<thead>\n<tr>\n<th></th>\n<th>XS</th>\n<th>S</th>\n<th>M</th>\n<th>L</th>\n<th>XL</th>\n<th>2XL</th>\n<th>3XL</th>\n<th>4XL</th>\n<th>5XL</th>\n<th>6XL</th>\n</tr>\n</thead>\n<tbody>\n<tr>\n<th>Body Length</th>\n<td>28.25</td>\n<td>29</td>\n<td>29.75</td>\n<td>30.5</td>\n<td>31.25</td>\n<td>32</td>\n<td>33</td>\n<td>33</td>\n<td>33</td>\n<td>33</td>\n</tr>\n<tr>\n<th>Body Width</th>\n<td>19.00</td>\n<td>20.50</td>\n<td>22.00</td>\n<td>23.50</td>\n<td>25.00</td>\n<td>26.50</td>\n<td>28.00</td>\n<td>29.50</td>\n<td>31.00</td>\n<td>32.50</td>\n</tr>\n<tr>\n<th>Sleeve Length</th>\n<td>18.88</td>\n<td>19.50</td>\n<td>20.13</td>\n<td>20.75</td>\n<td>21.38</td>\n<td>22.00</td>\n<td>22.63</td>\n<td>23.13</td>\n<td>23.63</td>\n<td>24.25</td>\n</tr>\n</tbody>\n</table>\n<h5><strong>Size Chart:</strong></h5>\n<table style=\"border: 1px solid lightgray;margin: 15px 0px 25px\">\n<thead>\n<tr>\n<th></th>\n<th>XS</th>\n<th>S</th>\n<th>M</th>\n<th>L</th>\n<th>XL</th>\n<th>2XL</th>\n<th>3XL</th>\n<th>4XL</th>\n<th>5XL</th>\n<th>6XL</th>\n</tr>\n</thead>\n<tbody>\n<tr>\n<th>Chest</th>\n<td>32-34</td>\n<td>35-38</td>\n<td>39-41</td>\n<td>42-45</td>\n<td>46-49</td>\n<td>50-52</td>\n<td>53-56</td>\n<td>57-60</td>\n<td>61-64</td>\n<td>65-67</td>\n</tr>\n</tbody>\n</table>",
+   "images": [],
+   "attributes": [
+    {
+     "name": "Size",
+     "values": [
+      "XS",
+      "S",
+      "M",
+      "L",
+      "XL",
+      "2XL",
+      "3XL",
+      "4XL",
+      "5XL",
+      "6XL"
+     ]
+    },
+    {
+     "name": "Color",
+     "values": [
+      "Black",
+      "Carbon",
+      "Navy",
+      "Red",
+      "Royal Blue"
+     ]
+    }
+   ],
+   "variations": [
+    {
+     "id": 3704,
+     "options": {
+      "Size": null,
+      "Color": "Red"
+     },
+     "price": 38.0,
+     "sku": ""
+    },
+    {
+     "id": 3705,
+     "options": {
+      "Size": null,
+      "Color": "Navy"
+     },
+     "price": 38.0,
+     "sku": ""
+    },
+    {
+     "id": 3706,
+     "options": {
+      "Size": null,
+      "Color": "Carbon"
+     },
+     "price": 38.0,
+     "sku": ""
+    },
+    {
+     "id": 3707,
+     "options": {
+      "Size": null,
+      "Color": "Black"
+     },
+     "price": 38.0,
+     "sku": ""
+    },
+    {
+     "id": 3682,
+     "options": {
+      "Size": null,
+      "Color": "Royal Blue"
+     },
+     "price": 38.0,
+     "sku": ""
+    }
+   ]
+  },
+  {
+   "id": 3578,
+   "name": "Ladies Short Sleeve Polo",
+   "slug": "ladies-short-sleeve-polo",
+   "sku": "",
+   "type": "variable",
+   "woo_url": "https://kornfieldonline.com/product/ladies-short-sleeve-polo/",
+   "categories": [
+    "Platinum Federal"
+   ],
+   "price": 38.0,
+   "regular_price": 38.0,
+   "short_description": "",
+   "description": "Product Specifications:\n\nXS\nS\nM\nL\nXL\n2XL\n3XL\n4XL\n\nBody Length\n24.00\n24.75\n25.50\n26.25\n27.00\n27.75\n27.75\n29.00\n\nBody Width\n17.50\n18.50\n19.50\n21.00\n22.50\n24.00\n25.50\n28.50\n\nSleeve Length\n15.00\n15.50\n16.00\n16.63\n17.25\n17.88\n18.50\n19.12\n\nSize Chart:\n\nXS\nS\nM\nL\nXL\n2XL\n3XL\n\nChest\n31-32\n33-35\n36-38!\n39-42\n43-45\n46-49\n50-53",
+   "description_html": "<h5><strong>Product Specifications:</strong></h5>\n<table style=\"border: 1px solid lightgray;margin: 15px 0px 25px\">\n<thead>\n<tr>\n<th></th>\n<th>XS</th>\n<th>S</th>\n<th>M</th>\n<th>L</th>\n<th>XL</th>\n<th>2XL</th>\n<th>3XL</th>\n<th>4XL</th>\n</tr>\n</thead>\n<tbody>\n<tr>\n<th>Body Length</th>\n<td>24.00</td>\n<td>24.75</td>\n<td>25.50</td>\n<td>26.25</td>\n<td>27.00</td>\n<td>27.75</td>\n<td>27.75</td>\n<td>29.00</td>\n</tr>\n<tr>\n<th>Body Width</th>\n<td>17.50</td>\n<td>18.50</td>\n<td>19.50</td>\n<td>21.00</td>\n<td>22.50</td>\n<td>24.00</td>\n<td>25.50</td>\n<td>28.50</td>\n</tr>\n<tr>\n<th>Sleeve Length</th>\n<td>15.00</td>\n<td>15.50</td>\n<td>16.00</td>\n<td>16.63</td>\n<td>17.25</td>\n<td>17.88</td>\n<td>18.50</td>\n<td>19.12</td>\n</tr>\n</tbody>\n</table>\n<h5><strong>Size Chart:</strong></h5>\n<table style=\"border: 1px solid lightgray;margin: 15px 0px 25px\">\n<thead>\n<tr>\n<th></th>\n<th>XS</th>\n<th>S</th>\n<th>M</th>\n<th>L</th>\n<th>XL</th>\n<th>2XL</th>\n<th>3XL</th>\n</tr>\n</thead>\n<tbody>\n<tr>\n<th>Chest</th>\n<td>31-32</td>\n<td>33-35</td>\n<td>36-38!</td>\n<td>39-42</td>\n<td>43-45</td>\n<td>46-49</td>\n<td>50-53</td>\n</tr>\n</tbody>\n</table>",
+   "images": [],
+   "attributes": [
+    {
+     "name": "Size",
+     "values": [
+      "XS",
+      "S",
+      "M",
+      "L",
+      "XL",
+      "2XL",
+      "3XL"
+     ]
+    },
+    {
+     "name": "Color",
+     "values": [
+      "Black",
+      "Charity Pink",
+      "Red",
+      "Columbia Blue",
+      "Royal Blue"
+     ]
+    }
+   ],
+   "variations": [
+    {
+     "id": 3713,
+     "options": {
+      "Size": null,
+      "Color": "Columbia Blue"
+     },
+     "price": 38.0,
+     "sku": ""
+    },
+    {
+     "id": 3714,
+     "options": {
+      "Size": null,
+      "Color": "Red"
+     },
+     "price": 38.0,
+     "sku": ""
+    },
+    {
+     "id": 3715,
+     "options": {
+      "Size": null,
+      "Color": "Charity Pink"
+     },
+     "price": 38.0,
+     "sku": ""
+    },
+    {
+     "id": 3716,
+     "options": {
+      "Size": null,
+      "Color": "Black"
+     },
+     "price": 38.0,
+     "sku": ""
+    },
+    {
+     "id": 3676,
+     "options": {
+      "Size": null,
+      "Color": "Royal Blue"
+     },
+     "price": 38.0,
+     "sku": ""
+    }
+   ]
+  }
+ ]
+}

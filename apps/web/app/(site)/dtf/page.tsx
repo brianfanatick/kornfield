@@ -24,7 +24,7 @@ export default function Dtf() {
             if (!p) return null;
             return (
               <Link key={o.slug} href={`/product/${p.slug}`} className="overflow-hidden rounded-xl border border-slate-200 hover:shadow-lg">
-                <div className="relative aspect-[4/3] bg-slate-50">{p.images[0] && <Image src={p.images[0]} alt="" fill className="object-cover" sizes="33vw" />}</div>
+                <div className="relative aspect-[4/3] bg-slate-50">{p.images[0] && <Image src={p.images[0].src} alt="" fill className="object-cover" sizes="33vw" />}</div>
                 <div className="p-5"><h2 className="text-lg font-bold">{p.name}</h2><p className="mt-1 text-slate-600">{o.blurb}</p></div>
               </Link>
             );

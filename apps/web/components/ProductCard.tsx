@@ -7,7 +7,7 @@ export function ProductCard({ p }: { p: Product }) {
     <Link href={`/product/${p.slug}`} className="group flex flex-col overflow-hidden rounded-lg border border-slate-200 bg-white transition hover:shadow-md">
       <div className="relative aspect-square bg-slate-50">
         {p.images[0] ? (
-          <Image src={p.images[0]} alt={p.name} fill sizes="(min-width:1024px) 25vw, 50vw" className="object-contain p-4 transition group-hover:scale-105" />
+          <Image src={p.images[0].src} alt={p.images[0].alt || p.name} fill sizes="(min-width:1024px) 25vw, 50vw" className="object-contain p-4 transition group-hover:scale-105" />
         ) : (
           <div className="flex h-full items-center justify-center text-sm text-slate-400">Image coming soon</div>
         )}

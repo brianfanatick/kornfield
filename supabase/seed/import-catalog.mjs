@@ -88,6 +88,25 @@ const addons = addonsIn.filter(known).map((r, i) => ({
   product_id: Number(r.product_id), field: r.field.replace(/:\s*$/, ""), option: r.option, price_cents: cents(r.price), pricing: r.pricing || null, sort_order: i,
 }));
 
+// Client stores: products only that client's members can see, at the store's prices.
+// Kornfield sets terms and email_domains per store in the admin later; nothing is guessed here.
+const storeFiles = [{ file: "client-store-pfcu.json", slug: "pfcu", name: "Platinum Federal Credit Union", tagline: "Branded apparel and gifts for the Platinum team" }];
+const stores = storeFiles.map((s) => {
+  const data = JSON.parse(read(s.file));
+  const rows = data.products.map((p, i) => ({
+    product: {
+      id: p.id, woo_id: p.id, slug: p.slug, name: p.name, sku: p.sku || null, category_id: null, woo_type: p.type,
+      base_price_cents: cents(p.price), regular_price_cents: cents(p.regular_price), sale_price_cents: null,
+      short_description: p.short_description || null, description: p.description || null, description_html: p.description_html || null,
+      images: (p.images ?? []).map((x) => x.src), image_alts: (p.images ?? []).map((x) => x.alt ?? ""),
+      options: p.attributes ?? [], in_stock: true, woo_url: p.woo_url ?? null, active: true, visibility: "client",
+    },
+    variants: (p.variations ?? []).map((v) => ({ product_id: p.id, woo_id: v.id, options: v.options, price_cents: cents(v.price), sku: v.sku || null })),
+    link: { product_id: p.id, unit_price_cents: cents(p.price), sort_order: i },
+  }));
+  return { ...s, rows };
+});
+
 const skipped = {
   print: printIn.prices.length - printPrices.length,
   finishing: printIn.finishing_prices.length - finishingPrices.length,
@@ -96,6 +115,7 @@ const skipped = {
 
 console.log(`categories ${categories.length}, products ${products.length}, product-categories ${productCategories.length}, variants ${variants.length}`);
 console.log(`print prices ${printPrices.length}, finishing prices ${finishingPrices.length}, sign/banner add-ons ${addons.length}`);
+for (const st of stores) console.log(`client store ${st.slug}: ${st.rows.length} products, ${st.rows.reduce((n, r) => n + r.variants.length, 0)} variants`);
 if (skipped.print || skipped.finishing || skipped.addons) console.log("skipped (product not in export, e.g. client store):", skipped);
 if (dryRun) process.exit(0);
 
@@ -135,6 +155,20 @@ await upsert("product_variants", variants, "woo_id");
 await replaceFor("print_prices", printPrices);
 await replaceFor("finishing_prices", finishingPrices);
 await replaceFor("product_addons", addons);
+for (const st of stores) {
+  let { data: store } = await db.from("client_stores").select("id, account_id").eq("slug", st.slug).maybeSingle();
+  if (!store) {
+    const { data: acct, error: e1 } = await db.from("accounts").insert({ name: st.name, kind: "business", is_member: true }).select("id").single();
+    if (e1) throw new Error(`accounts: ${e1.message}`);
+    const { data: created, error: e2 } = await db.from("client_stores").insert({ account_id: acct.id, slug: st.slug, name: st.name, tagline: st.tagline }).select("id, account_id").single();
+    if (e2) throw new Error(`client_stores: ${e2.message}`);
+    store = created;
+  }
+  await upsert("products", st.rows.map((r) => r.product), "id");
+  await upsert("product_variants", st.rows.flatMap((r) => r.variants), "woo_id");
+  await upsert("account_products", st.rows.map((r) => ({ ...r.link, account_id: store.account_id })), "account_id,product_id");
+  console.log(`  client store ${st.slug}: ready`);
+}
 // Keep the id sequences ahead of the imported WooCommerce ids.
 const { error } = await db.rpc("sync_catalog_sequences");
 if (error) console.warn("sequence sync skipped:", error.message);
