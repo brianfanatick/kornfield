@@ -1,11 +1,17 @@
 // Compiles the kornfieldonline.com export (supabase/seed/catalog/) into the compact
 // catalog the web app reads (data/catalog.json). Runs before dev, build and typecheck.
 // Once Supabase is live, lib/catalog.ts reads the same shape from the database.
-import { readFileSync, writeFileSync, mkdirSync } from "node:fs";
+import { readFileSync, writeFileSync, mkdirSync, existsSync } from "node:fs";
 
 const src = new URL("../../../supabase/seed/catalog/", import.meta.url);
 const read = (f) => JSON.parse(readFileSync(new URL(f, src), "utf8"));
 const cents = (v) => (v === null || v === undefined || v === "" ? null : Math.round(Number(v) * 100));
+// Product photos were copied into public/media (see packages/shared/src/media.ts).
+const WP_UPLOADS = /^https?:\/\/(?:www\.)?kornfieldonline\.com\/wp-content\/uploads\/(.+?)\.[a-z0-9]+$/i;
+const media = (u) => {
+  const m = WP_UPLOADS.exec(u ?? "");
+  return m && existsSync(new URL(`../public/media/${m[1]}.webp`, import.meta.url)) ? `/media/${m[1]}.webp` : u;
+};
 const clean = (s) => (s ?? "").replace(/\s+/g, " ").trim();
 
 const cats = read("categories.json");
@@ -57,7 +63,7 @@ const products = prods.map((p) => {
     salePriceCents: cents(p.sale_price),
     shortDescription: clean(p.short_description),
     description: clean(p.description),
-    images: (p.images ?? []).map((i) => ({ src: i.src, alt: i.alt ?? "" })),
+    images: (p.images ?? []).map((i) => ({ src: media(i.src), alt: i.alt ?? "" })),
     inStock: p.in_stock !== false,
     pricing,
   };

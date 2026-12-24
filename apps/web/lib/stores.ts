@@ -1,5 +1,6 @@
 import { supabaseServer } from "@/lib/supabase/server";
 import type { Product } from "@/lib/catalog";
+import { localMedia } from "@kornfield/shared";
 
 export interface ClientStore {
   id: string;
@@ -42,7 +43,7 @@ export async function getStore(slug: string): Promise<{ store: ClientStore; prod
       id: p.id, slug: p.slug, name: p.name, sku: p.sku, type: p.woo_type ?? "simple", categoryIds: [],
       priceCents: price, regularPriceCents: p.base_price_cents, salePriceCents: null,
       shortDescription: p.short_description ?? "", description: p.description ?? "",
-      images: (p.images ?? []).map((src, i) => ({ src, alt: p.image_alts?.[i] ?? "" })), inStock: p.in_stock,
+      images: (p.images ?? []).map((src, i) => ({ src: localMedia(src), alt: p.image_alts?.[i] ?? "" })), inStock: p.in_stock,
       pricing: attributes.length
         ? { kind: "variable", attributes, variations: p.product_variants.map((v) => ({ options: v.options, priceCents: unit_price_cents ?? v.price_cents })) }
         : { kind: "simple" },
