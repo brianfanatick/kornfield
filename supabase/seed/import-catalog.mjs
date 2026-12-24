@@ -64,7 +64,7 @@ const products = productsIn.map((p) => {
     sale_price_cents: cents(p.sale_price),
     short_description: p.short_description || null,
     description: p.description || null,
-    description_html: p.description_html || null,
+    description_html: process.argv.includes("--lean") ? null : p.description_html || null,
     images: (p.images ?? []).map((i) => i.src),
     image_alts: (p.images ?? []).map((i) => i.alt ?? ""),
     options: p.attributes ?? [],
