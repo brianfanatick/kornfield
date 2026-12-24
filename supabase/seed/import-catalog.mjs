@@ -5,6 +5,7 @@
  * replaced per product. WooCommerce ids are kept as our ids so old links map 1:1.
  *
  *   node supabase/seed/import-catalog.mjs --dry-run      # check the files, write nothing
+ *   node supabase/seed/import-catalog.mjs --sql out/     # SQL files to paste into the SQL Editor instead
  *   SUPABASE_URL=... SUPABASE_SERVICE_ROLE_KEY=... node supabase/seed/import-catalog.mjs
  *
  * The service role key bypasses row-level security: run this from your own machine
@@ -118,6 +119,49 @@ console.log(`print prices ${printPrices.length}, finishing prices ${finishingPri
 for (const st of stores) console.log(`client store ${st.slug}: ${st.rows.length} products, ${st.rows.reduce((n, r) => n + r.variants.length, 0)} variants`);
 if (skipped.print || skipped.finishing || skipped.addons) console.log("skipped (product not in export, e.g. client store):", skipped);
 if (dryRun) process.exit(0);
+
+// ---------- or write SQL files to paste into the Supabase SQL Editor (no service key needed)
+const sqlIdx = process.argv.indexOf("--sql");
+if (sqlIdx > 0) {
+  const { mkdirSync, writeFileSync } = await import("node:fs");
+  const out = process.argv[sqlIdx + 1] ?? "catalog-sql";
+  mkdirSync(out, { recursive: true });
+  const lit = (v) => v === null || v === undefined ? "null"
+    : typeof v === "number" || typeof v === "boolean" ? String(v)
+    : Array.isArray(v) && v.every((x) => typeof x === "string") && v.length ? `array[${v.map(lit).join(",")}]::text[]`
+    : Array.isArray(v) && !v.length ? "'{}'"
+    : typeof v === "object" ? `${lit(JSON.stringify(v))}::jsonb`
+    : `'${String(v).replace(/'/g, "''")}'`;
+  const jsonCols = new Set(["options"]);
+  const insert = (table, rows, conflict) => {
+    if (!rows.length) return "";
+    const cols = Object.keys(rows[0]);
+    const vals = rows.map((r) => `(${cols.map((c) => (jsonCols.has(c) && Array.isArray(r[c]) && !r[c].length ? "'[]'::jsonb" : jsonCols.has(c) ? `${lit(JSON.stringify(r[c]))}::jsonb` : lit(r[c]))).join(",")})`);
+    const set = cols.filter((c) => c !== conflict).map((c) => `${c} = excluded.${c}`).join(", ");
+    return `insert into ${table} (${cols.join(",")}) values\n${vals.join(",\n")}\n${conflict ? `on conflict (${conflict}) do update set ${set}` : ""};\n`;
+  };
+  const chunks = (rows, n) => Array.from({ length: Math.ceil(rows.length / n) }, (_, i) => rows.slice(i * n, i * n + n));
+  const files = [];
+  const add = (sql) => files.push(`begin;\n${sql}commit;\n`);
+  add(insert("categories", categories, "id"));
+  for (const c of chunks(products, 120)) add(insert("products", c, "id"));
+  const ids = products.map((p) => p.id).join(",");
+  add(`delete from product_categories where product_id in (${ids});\n` + insert("product_categories", productCategories, "") +
+      insert("product_variants", variants, "woo_id") +
+      `delete from print_prices where product_id in (${ids});\ndelete from finishing_prices where product_id in (${ids});\ndelete from product_addons where product_id in (${ids});\n` +
+      insert("print_prices", printPrices, "") + insert("finishing_prices", finishingPrices, "") + insert("product_addons", addons, ""));
+  for (const st of stores) {
+    add(`insert into accounts (name, kind, is_member) select ${lit(st.name)}, 'business', true where not exists (select 1 from client_stores where slug = ${lit(st.slug)});\n` +
+      `insert into client_stores (account_id, slug, name, tagline) select id, ${lit(st.slug)}, ${lit(st.name)}, ${lit(st.tagline)} from accounts where name = ${lit(st.name)} and not exists (select 1 from client_stores where slug = ${lit(st.slug)}) order by created_at desc limit 1;\n` +
+      insert("products", st.rows.map((r) => r.product), "id") +
+      insert("product_variants", st.rows.flatMap((r) => r.variants), "woo_id") +
+      insert("account_products", st.rows.map((r) => ({ ...r.link, account_id: "__ACCT__" })), "account_id,product_id").replace(/'__ACCT__'/g, `(select account_id from client_stores where slug = ${lit(st.slug)})`).replace(/on conflict \(account_id,product_id\) do update set .*/, "on conflict (account_id, product_id) do update set unit_price_cents = excluded.unit_price_cents, sort_order = excluded.sort_order;"));
+  }
+  add("select sync_catalog_sequences();\n");
+  files.forEach((f, i) => writeFileSync(`${out}/${String(i + 1).padStart(2, "0")}.sql`, f));
+  console.log(`wrote ${files.length} SQL files to ${out}`);
+  process.exit(0);
+}
 
 // ---------- write
 const url = process.env.SUPABASE_URL, key = process.env.SUPABASE_SERVICE_ROLE_KEY;
