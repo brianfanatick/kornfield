@@ -3,9 +3,9 @@ export const site = {
   tagline: "Printing, awards, signs and custom apparel in Atlanta",
   url: process.env.NEXT_PUBLIC_SITE_URL ?? "http://localhost:3000",
   isStaging: process.env.NEXT_PUBLIC_STAGING !== "false",
-  phone: "+1 770-447-1106",
+  phone: "(770) 447-1106",
   phoneHref: "tel:+17704471106",
-  email: "kornfieldprinting@gmail.com",
+  email: "info@kornfieldonline.com",
   address: {
     street: "2395 Pleasantdale Rd, Suite 8",
     city: "Atlanta",
@@ -15,15 +15,14 @@ export const site = {
   },
   mapUrl:
     "https://www.google.com/maps?q=2395+Pleasantdale+Rd+Suite+8+Atlanta,+GA+30340",
-  logo: "/logo-badge.png",
+  logo: "/logo-mark.png",
 };
 
 export const nav = [
-  { label: "Printed Products", href: "/shop" },
-  { label: "DTF Transfers", href: "/dtf" },
-  { label: "Custom Tees", href: "/custom-design" },
-  { label: "Awards", href: "/awards" },
-  { label: "Plaques", href: "/product-category/plaques" },
+  { label: "Home", href: "/" },
   { label: "Signs & Banners", href: "/signs" },
-  { label: "Contact", href: "/contact-us" },
+  { label: "T-Shirts & Apparel", href: "/custom-design" },
+  { label: "Printing", href: "/shop" },
+  { label: "Awards & Promotions", href: "/awards" },
+  { label: "About Us", href: "/about-us" },
 ];
